@@ -1,0 +1,100 @@
+PartyDeck - PRO App Store Release Package
+
+Premium party challenge game.
+No ads. One-time purchase. Full experience.
+
+CORE IDEA
+Swipe cards. Complete challenges. Start instant fun.
+
+POSITIONING
+- Premium swipe-based party challenge game for friends and game nights
+- One-time purchase: 4.99 EUR
+- No ads, no distractions
+- Playable with or without alcohol
+
+DESIGN STYLE
+- Dark background: #0F0F0F
+- Neon purple accent glow
+- Minimal UI
+- Glassmorphism card treatment
+
+APP ICON PROMPT
+Minimalist premium mobile app icon, dark background (#0F0F0F), glowing neon purple playing card in the center, soft glow, glassmorphism style, modern, clean, high contrast, Apple App Store style, no text
+
+Optional refinement:
+- Add a small beer symbol inside the card
+- Keep it subtle and minimalist
+
+SCREENSHOT TEXTS
+1. Turn any night into a party
+   Visual: one large glowing card centered on screen
+
+2. Swipe cards. Start chaos.
+   Visual: overlapping swipe animation with motion
+
+3. No ads. No distractions.
+   Visual: one clean card, no clutter, no banners
+
+4. Hundreds of unique challenges
+   Visual: stacked deck, category chips, visible variety
+
+5. Perfect for friends & game nights
+   Visual: social energy, multiplayer feel, playful mood
+
+6. One price. Full experience.
+   Visual: premium close with clean pricing message
+
+APP STORE METADATA
+App name: PartyDeck
+Subtitle: Premium party challenges
+Promo text: Swipe bold party cards in a premium ad-free experience built for unforgettable nights.
+Price: 4.99 EUR
+
+SHORT DESCRIPTION
+Turn any night into a party with premium swipe-based challenges, fast rounds, and zero ads.
+
+LONG DESCRIPTION
+Turn any night into a party.
+
+PartyDeck is a premium, ad-free party challenge game built for friends, laughter, and unforgettable game nights. Swipe through bold challenge cards, keep the pace fast, and let the room decide who steps up next.
+
+Why PartyDeck works:
+- Fast swipe gameplay that starts instantly
+- Hundreds of replayable party challenges
+- Clean premium interface with no ad clutter
+- Great for friends, pre-games, birthdays, and casual game nights
+- One price, full access
+
+PartyDeck is designed to keep the mood social, playful, and easy to jump into. Some cards mention an optional sip, but the game works fully without alcohol and no player should be pressured to drink or share private content.
+
+KEYWORDS
+party game, drinking game, friends game, challenge game, card game, group game, game night, party deck, swipe game, premium game
+
+CARD PACK
+- Included starter library: 292 cards
+- Categories: warmup, spotlight, vote, duo, chaos, speed, story, group, elite, choice
+- File: data/cards.json
+
+EXAMPLE CARDS
+- {player} gives the group a 15-second sales pitch for their ideal late-night snack.
+- Everyone points at the player most likely to survive a zombie movie.
+- Choose a partner and invent a luxury perfume brand in 20 seconds.
+- The whole group has 20 seconds to agree on one song that saves any playlist.
+- Elite card: {player} must reveal a hot take nobody here expects, or pick a harder challenge.
+
+SAFETY AND STORE NOTES
+- Target positioning: 17+
+- Actual App Store age rating depends on the App Store Connect content questionnaire
+- No forced drinking
+- Works without alcohol
+- Add the disclaimer to onboarding and the App Store description
+
+RECOMMENDED DISCLAIMER
+PartyDeck is designed for fun social play. Any sip references are optional, the game works without alcohol, and players should never be pressured to drink or reveal private content.
+
+RELEASE CHECKLIST
+- Finalize app icon exports from the prompt above
+- Produce six App Store screenshots using the copy in this package
+- Add the in-app disclaimer to onboarding or settings
+- Import data/cards.json into the production content pipeline
+- Verify pricing, metadata, and final age rating in App Store Connect

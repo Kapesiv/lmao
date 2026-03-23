@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#181320"/>
+      <stop offset="55%" stop-color="#0F0F0F"/>
+      <stop offset="100%" stop-color="#070707"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="50%" cy="30%" r="60%">
+      <stop offset="0%" stop-color="#A970FF" stop-opacity="0.65"/>
+      <stop offset="60%" stop-color="#7C3AED" stop-opacity="0.20"/>
+      <stop offset="100%" stop-color="#7C3AED" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="cardStroke" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#E6D5FF" stop-opacity="0.70"/>
+      <stop offset="100%" stop-color="#8B5CF6" stop-opacity="0.30"/>
+    </linearGradient>
+    <linearGradient id="cardFill" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.17"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.05"/>
+    </linearGradient>
+    <filter id="softGlow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="36" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+  
+  <rect width="1024" height="1024" rx="220" fill="url(#bg)"/>
+  <circle cx="512" cy="380" r="280" fill="url(#glow)"/>
+  <g filter="url(#softGlow)">
+    <rect x="292" y="190" width="440" height="644" rx="78" fill="url(#cardFill)" stroke="url(#cardStroke)" stroke-width="8"/>
+    <rect x="332" y="230" width="360" height="564" rx="60" fill="#120D1E" fill-opacity="0.42" stroke="#D7BEFF" stroke-opacity="0.40" stroke-width="3"/>
+  </g>
+  <path d="M512 332c-30 0-54 24-54 54 0 17 7 31 18 41-20 8-34 28-34 50v16h140v-16c0-22-14-42-34-50 11-10 18-24 18-41 0-30-24-54-54-54Z" fill="#B983FF" fill-opacity="0.92"/>
+  <rect x="492" y="490" width="40" height="108" rx="20" fill="#CDA8FF"/>
+  <rect x="456" y="596" width="112" height="28" rx="14" fill="#CDA8FF"/>
+  <path d="M424 676c47-20 129-20 176 0" stroke="#E7D6FF" stroke-width="12" stroke-linecap="round" opacity="0.85"/>
+  <circle cx="382" cy="294" r="10" fill="#ECDDFF" fill-opacity="0.90"/>
+  <circle cx="642" cy="706" r="8" fill="#ECDDFF" fill-opacity="0.72"/>
+
+</svg>

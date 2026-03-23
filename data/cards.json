@@ -1,0 +1,3232 @@
+{
+  "app": "PartyDeck",
+  "version": 1,
+  "disclaimer": "This game works without alcohol. Any sip references are optional. Do not pressure anyone to drink or share private content.",
+  "card_count": 292,
+  "categories": [
+    "chaos",
+    "choice",
+    "duo",
+    "elite",
+    "group",
+    "speed",
+    "spotlight",
+    "story",
+    "vote",
+    "warmup"
+  ],
+  "cards": [
+    {
+      "id": "warmup-001",
+      "category": "warmup",
+      "intensity": "low",
+      "alcohol_optional": true,
+      "prompt": "{player} gives the group a 15-second sales pitch for their ideal late-night snack.",
+      "tags": [
+        "icebreaker",
+        "talk"
+      ]
+    },
+    {
+      "id": "warmup-002",
+      "category": "warmup",
+      "intensity": "low",
+      "alcohol_optional": true,
+      "prompt": "{player} explains why one late-night snack deserves far more respect than it gets.",
+      "tags": [
+        "icebreaker",
+        "opinion"
+      ]
+    },
+    {
+      "id": "warmup-003",
+      "category": "warmup",
+      "intensity": "low",
+      "alcohol_optional": true,
+      "prompt": "{player} shares their most controversial opinion about the perfect late-night snack.",
+      "tags": [
+        "icebreaker",
+        "opinion"
+      ]
+    },
+    {
+      "id": "warmup-004",
+      "category": "warmup",
+      "intensity": "low",
+      "alcohol_optional": true,
+      "prompt": "{player} ranks three versions of a late-night snack from elite to cursed and defends the top pick.",
+      "tags": [
+        "icebreaker",
+        "ranking"
+      ]
+    },
+    {
+      "id": "warmup-005",
+      "category": "warmup",
+      "intensity": "low",
+      "alcohol_optional": true,
+      "prompt": "{player} gives the group a 15-second sales pitch for their ideal karaoke song.",
+      "tags": [
+        "icebreaker",
+        "talk"
+      ]
+    },
+    {
+      "id": "warmup-006",
+      "category": "warmup",
+      "intensity": "low",
+      "alcohol_optional": true,
+      "prompt": "{player} explains why one karaoke song deserves far more respect than it gets.",
+      "tags": [
+        "icebreaker",
+        "opinion"
+      ]
+    },
+    {
+      "id": "warmup-007",
+      "category": "warmup",
+      "intensity": "low",
+      "alcohol_optional": true,
+      "prompt": "{player} shares their most controversial opinion about the perfect karaoke song.",
+      "tags": [
+        "icebreaker",
+        "opinion"
+      ]
+    },
+    {
+      "id": "warmup-008",
+      "category": "warmup",
+      "intensity": "low",
+      "alcohol_optional": true,
+      "prompt": "{player} ranks three versions of a karaoke song from elite to cursed and defends the top pick.",
+      "tags": [
+        "icebreaker",
+        "ranking"
+      ]
+    },
+    {
+      "id": "warmup-009",
+      "category": "warmup",
+      "intensity": "low",
+      "alcohol_optional": true,
+      "prompt": "{player} gives the group a 15-second sales pitch for their ideal weekend plan.",
+      "tags": [
+        "icebreaker",
+        "talk"
+      ]
+    },
+    {
+      "id": "warmup-010",
+      "category": "warmup",
+      "intensity": "low",
+      "alcohol_optional": true,
+      "prompt": "{player} explains why one weekend plan deserves far more respect than it gets.",
+      "tags": [
+        "icebreaker",
+        "opinion"
+      ]
+    },
+    {
+      "id": "warmup-011",
+      "category": "warmup",
+      "intensity": "low",
+      "alcohol_optional": true,
+      "prompt": "{player} shares their most controversial opinion about the perfect weekend plan.",
+      "tags": [
+        "icebreaker",
+        "opinion"
+      ]
+    },
+    {
+      "id": "warmup-012",
+      "category": "warmup",
+      "intensity": "low",
+      "alcohol_optional": true,
+      "prompt": "{player} ranks three versions of a weekend plan from elite to cursed and defends the top pick.",
+      "tags": [
+        "icebreaker",
+        "ranking"
+      ]
+    },
+    {
+      "id": "warmup-013",
+      "category": "warmup",
+      "intensity": "low",
+      "alcohol_optional": true,
+      "prompt": "{player} gives the group a 15-second sales pitch for their ideal group chat name.",
+      "tags": [
+        "icebreaker",
+        "talk"
+      ]
+    },
+    {
+      "id": "warmup-014",
+      "category": "warmup",
+      "intensity": "low",
+      "alcohol_optional": true,
+      "prompt": "{player} explains why one group chat name deserves far more respect than it gets.",
+      "tags": [
+        "icebreaker",
+        "opinion"
+      ]
+    },
+    {
+      "id": "warmup-015",
+      "category": "warmup",
+      "intensity": "low",
+      "alcohol_optional": true,
+      "prompt": "{player} shares their most controversial opinion about the perfect group chat name.",
+      "tags": [
+        "icebreaker",
+        "opinion"
+      ]
+    },
+    {
+      "id": "warmup-016",
+      "category": "warmup",
+      "intensity": "low",
+      "alcohol_optional": true,
+      "prompt": "{player} ranks three versions of a group chat name from elite to cursed and defends the top pick.",
+      "tags": [
+        "icebreaker",
+        "ranking"
+      ]
+    },
+    {
+      "id": "warmup-017",
+      "category": "warmup",
+      "intensity": "low",
+      "alcohol_optional": true,
+      "prompt": "{player} gives the group a 15-second sales pitch for their ideal road trip job.",
+      "tags": [
+        "icebreaker",
+        "talk"
+      ]
+    },
+    {
+      "id": "warmup-018",
+      "category": "warmup",
+      "intensity": "low",
+      "alcohol_optional": true,
+      "prompt": "{player} explains why one road trip job deserves far more respect than it gets.",
+      "tags": [
+        "icebreaker",
+        "opinion"
+      ]
+    },
+    {
+      "id": "warmup-019",
+      "category": "warmup",
+      "intensity": "low",
+      "alcohol_optional": true,
+      "prompt": "{player} shares their most controversial opinion about the perfect road trip job.",
+      "tags": [
+        "icebreaker",
+        "opinion"
+      ]
+    },
+    {
+      "id": "warmup-020",
+      "category": "warmup",
+      "intensity": "low",
+      "alcohol_optional": true,
+      "prompt": "{player} ranks three versions of a road trip job from elite to cursed and defends the top pick.",
+      "tags": [
+        "icebreaker",
+        "ranking"
+      ]
+    },
+    {
+      "id": "warmup-021",
+      "category": "warmup",
+      "intensity": "low",
+      "alcohol_optional": true,
+      "prompt": "{player} gives the group a 15-second sales pitch for their ideal party entrance.",
+      "tags": [
+        "icebreaker",
+        "talk"
+      ]
+    },
+    {
+      "id": "warmup-022",
+      "category": "warmup",
+      "intensity": "low",
+      "alcohol_optional": true,
+      "prompt": "{player} explains why one party entrance deserves far more respect than it gets.",
+      "tags": [
+        "icebreaker",
+        "opinion"
+      ]
+    },
+    {
+      "id": "warmup-023",
+      "category": "warmup",
+      "intensity": "low",
+      "alcohol_optional": true,
+      "prompt": "{player} shares their most controversial opinion about the perfect party entrance.",
+      "tags": [
+        "icebreaker",
+        "opinion"
+      ]
+    },
+    {
+      "id": "warmup-024",
+      "category": "warmup",
+      "intensity": "low",
+      "alcohol_optional": true,
+      "prompt": "{player} ranks three versions of a party entrance from elite to cursed and defends the top pick.",
+      "tags": [
+        "icebreaker",
+        "ranking"
+      ]
+    },
+    {
+      "id": "warmup-025",
+      "category": "warmup",
+      "intensity": "low",
+      "alcohol_optional": true,
+      "prompt": "{player} gives the group a 15-second sales pitch for their ideal dessert.",
+      "tags": [
+        "icebreaker",
+        "talk"
+      ]
+    },
+    {
+      "id": "warmup-026",
+      "category": "warmup",
+      "intensity": "low",
+      "alcohol_optional": true,
+      "prompt": "{player} explains why one dessert deserves far more respect than it gets.",
+      "tags": [
+        "icebreaker",
+        "opinion"
+      ]
+    },
+    {
+      "id": "warmup-027",
+      "category": "warmup",
+      "intensity": "low",
+      "alcohol_optional": true,
+      "prompt": "{player} shares their most controversial opinion about the perfect dessert.",
+      "tags": [
+        "icebreaker",
+        "opinion"
+      ]
+    },
+    {
+      "id": "warmup-028",
+      "category": "warmup",
+      "intensity": "low",
+      "alcohol_optional": true,
+      "prompt": "{player} ranks three versions of a dessert from elite to cursed and defends the top pick.",
+      "tags": [
+        "icebreaker",
+        "ranking"
+      ]
+    },
+    {
+      "id": "warmup-029",
+      "category": "warmup",
+      "intensity": "low",
+      "alcohol_optional": true,
+      "prompt": "{player} gives the group a 15-second sales pitch for their ideal vacation city.",
+      "tags": [
+        "icebreaker",
+        "talk"
+      ]
+    },
+    {
+      "id": "warmup-030",
+      "category": "warmup",
+      "intensity": "low",
+      "alcohol_optional": true,
+      "prompt": "{player} explains why one vacation city deserves far more respect than it gets.",
+      "tags": [
+        "icebreaker",
+        "opinion"
+      ]
+    },
+    {
+      "id": "warmup-031",
+      "category": "warmup",
+      "intensity": "low",
+      "alcohol_optional": true,
+      "prompt": "{player} shares their most controversial opinion about the perfect vacation city.",
+      "tags": [
+        "icebreaker",
+        "opinion"
+      ]
+    },
+    {
+      "id": "warmup-032",
+      "category": "warmup",
+      "intensity": "low",
+      "alcohol_optional": true,
+      "prompt": "{player} ranks three versions of a vacation city from elite to cursed and defends the top pick.",
+      "tags": [
+        "icebreaker",
+        "ranking"
+      ]
+    },
+    {
+      "id": "spotlight-033",
+      "category": "spotlight",
+      "intensity": "medium",
+      "alcohol_optional": true,
+      "prompt": "{player} performs their best celebrity impression for 10 seconds.",
+      "tags": [
+        "performance",
+        "solo"
+      ]
+    },
+    {
+      "id": "spotlight-034",
+      "category": "spotlight",
+      "intensity": "medium",
+      "alcohol_optional": true,
+      "prompt": "{player} commits to a full-power best celebrity impression until someone laughs.",
+      "tags": [
+        "performance",
+        "comedy"
+      ]
+    },
+    {
+      "id": "spotlight-035",
+      "category": "spotlight",
+      "intensity": "medium",
+      "alcohol_optional": true,
+      "prompt": "{player} turns the room into a stage with a best celebrity impression.",
+      "tags": [
+        "performance",
+        "solo"
+      ]
+    },
+    {
+      "id": "spotlight-036",
+      "category": "spotlight",
+      "intensity": "medium",
+      "alcohol_optional": true,
+      "prompt": "{player} delivers a best celebrity impression like the whole app depends on it.",
+      "tags": [
+        "performance",
+        "bold"
+      ]
+    },
+    {
+      "id": "spotlight-037",
+      "category": "spotlight",
+      "intensity": "medium",
+      "alcohol_optional": true,
+      "prompt": "{player} performs their most dramatic slow-motion walk for 10 seconds.",
+      "tags": [
+        "performance",
+        "solo"
+      ]
+    },
+    {
+      "id": "spotlight-038",
+      "category": "spotlight",
+      "intensity": "medium",
+      "alcohol_optional": true,
+      "prompt": "{player} commits to a full-power most dramatic slow-motion walk until someone laughs.",
+      "tags": [
+        "performance",
+        "comedy"
+      ]
+    },
+    {
+      "id": "spotlight-039",
+      "category": "spotlight",
+      "intensity": "medium",
+      "alcohol_optional": true,
+      "prompt": "{player} turns the room into a stage with a most dramatic slow-motion walk.",
+      "tags": [
+        "performance",
+        "solo"
+      ]
+    },
+    {
+      "id": "spotlight-040",
+      "category": "spotlight",
+      "intensity": "medium",
+      "alcohol_optional": true,
+      "prompt": "{player} delivers a most dramatic slow-motion walk like the whole app depends on it.",
+      "tags": [
+        "performance",
+        "bold"
+      ]
+    },
+    {
+      "id": "spotlight-041",
+      "category": "spotlight",
+      "intensity": "medium",
+      "alcohol_optional": true,
+      "prompt": "{player} performs their worst fake product ad for 10 seconds.",
+      "tags": [
+        "performance",
+        "solo"
+      ]
+    },
+    {
+      "id": "spotlight-042",
+      "category": "spotlight",
+      "intensity": "medium",
+      "alcohol_optional": true,
+      "prompt": "{player} commits to a full-power worst fake product ad until someone laughs.",
+      "tags": [
+        "performance",
+        "comedy"
+      ]
+    },
+    {
+      "id": "spotlight-043",
+      "category": "spotlight",
+      "intensity": "medium",
+      "alcohol_optional": true,
+      "prompt": "{player} turns the room into a stage with a worst fake product ad.",
+      "tags": [
+        "performance",
+        "solo"
+      ]
+    },
+    {
+      "id": "spotlight-044",
+      "category": "spotlight",
+      "intensity": "medium",
+      "alcohol_optional": true,
+      "prompt": "{player} delivers a worst fake product ad like the whole app depends on it.",
+      "tags": [
+        "performance",
+        "bold"
+      ]
+    },
+    {
+      "id": "spotlight-045",
+      "category": "spotlight",
+      "intensity": "medium",
+      "alcohol_optional": true,
+      "prompt": "{player} performs their cleanest dance move for 10 seconds.",
+      "tags": [
+        "performance",
+        "solo"
+      ]
+    },
+    {
+      "id": "spotlight-046",
+      "category": "spotlight",
+      "intensity": "medium",
+      "alcohol_optional": true,
+      "prompt": "{player} commits to a full-power cleanest dance move until someone laughs.",
+      "tags": [
+        "performance",
+        "comedy"
+      ]
+    },
+    {
+      "id": "spotlight-047",
+      "category": "spotlight",
+      "intensity": "medium",
+      "alcohol_optional": true,
+      "prompt": "{player} turns the room into a stage with a cleanest dance move.",
+      "tags": [
+        "performance",
+        "solo"
+      ]
+    },
+    {
+      "id": "spotlight-048",
+      "category": "spotlight",
+      "intensity": "medium",
+      "alcohol_optional": true,
+      "prompt": "{player} delivers a cleanest dance move like the whole app depends on it.",
+      "tags": [
+        "performance",
+        "bold"
+      ]
+    },
+    {
+      "id": "spotlight-049",
+      "category": "spotlight",
+      "intensity": "medium",
+      "alcohol_optional": true,
+      "prompt": "{player} performs their movie trailer voice for 10 seconds.",
+      "tags": [
+        "performance",
+        "solo"
+      ]
+    },
+    {
+      "id": "spotlight-050",
+      "category": "spotlight",
+      "intensity": "medium",
+      "alcohol_optional": true,
+      "prompt": "{player} commits to a full-power movie trailer voice until someone laughs.",
+      "tags": [
+        "performance",
+        "comedy"
+      ]
+    },
+    {
+      "id": "spotlight-051",
+      "category": "spotlight",
+      "intensity": "medium",
+      "alcohol_optional": true,
+      "prompt": "{player} turns the room into a stage with a movie trailer voice.",
+      "tags": [
+        "performance",
+        "solo"
+      ]
+    },
+    {
+      "id": "spotlight-052",
+      "category": "spotlight",
+      "intensity": "medium",
+      "alcohol_optional": true,
+      "prompt": "{player} delivers a movie trailer voice like the whole app depends on it.",
+      "tags": [
+        "performance",
+        "bold"
+      ]
+    },
+    {
+      "id": "spotlight-053",
+      "category": "spotlight",
+      "intensity": "medium",
+      "alcohol_optional": true,
+      "prompt": "{player} performs their overconfident weather forecast for 10 seconds.",
+      "tags": [
+        "performance",
+        "solo"
+      ]
+    },
+    {
+      "id": "spotlight-054",
+      "category": "spotlight",
+      "intensity": "medium",
+      "alcohol_optional": true,
+      "prompt": "{player} commits to a full-power overconfident weather forecast until someone laughs.",
+      "tags": [
+        "performance",
+        "comedy"
+      ]
+    },
+    {
+      "id": "spotlight-055",
+      "category": "spotlight",
+      "intensity": "medium",
+      "alcohol_optional": true,
+      "prompt": "{player} turns the room into a stage with a overconfident weather forecast.",
+      "tags": [
+        "performance",
+        "solo"
+      ]
+    },
+    {
+      "id": "spotlight-056",
+      "category": "spotlight",
+      "intensity": "medium",
+      "alcohol_optional": true,
+      "prompt": "{player} delivers a overconfident weather forecast like the whole app depends on it.",
+      "tags": [
+        "performance",
+        "bold"
+      ]
+    },
+    {
+      "id": "spotlight-057",
+      "category": "spotlight",
+      "intensity": "medium",
+      "alcohol_optional": true,
+      "prompt": "{player} performs their victory speech for 10 seconds.",
+      "tags": [
+        "performance",
+        "solo"
+      ]
+    },
+    {
+      "id": "spotlight-058",
+      "category": "spotlight",
+      "intensity": "medium",
+      "alcohol_optional": true,
+      "prompt": "{player} commits to a full-power victory speech until someone laughs.",
+      "tags": [
+        "performance",
+        "comedy"
+      ]
+    },
+    {
+      "id": "spotlight-059",
+      "category": "spotlight",
+      "intensity": "medium",
+      "alcohol_optional": true,
+      "prompt": "{player} turns the room into a stage with a victory speech.",
+      "tags": [
+        "performance",
+        "solo"
+      ]
+    },
+    {
+      "id": "spotlight-060",
+      "category": "spotlight",
+      "intensity": "medium",
+      "alcohol_optional": true,
+      "prompt": "{player} delivers a victory speech like the whole app depends on it.",
+      "tags": [
+        "performance",
+        "bold"
+      ]
+    },
+    {
+      "id": "spotlight-061",
+      "category": "spotlight",
+      "intensity": "medium",
+      "alcohol_optional": true,
+      "prompt": "{player} performs their dramatic apology for 10 seconds.",
+      "tags": [
+        "performance",
+        "solo"
+      ]
+    },
+    {
+      "id": "spotlight-062",
+      "category": "spotlight",
+      "intensity": "medium",
+      "alcohol_optional": true,
+      "prompt": "{player} commits to a full-power dramatic apology until someone laughs.",
+      "tags": [
+        "performance",
+        "comedy"
+      ]
+    },
+    {
+      "id": "spotlight-063",
+      "category": "spotlight",
+      "intensity": "medium",
+      "alcohol_optional": true,
+      "prompt": "{player} turns the room into a stage with a dramatic apology.",
+      "tags": [
+        "performance",
+        "solo"
+      ]
+    },
+    {
+      "id": "spotlight-064",
+      "category": "spotlight",
+      "intensity": "medium",
+      "alcohol_optional": true,
+      "prompt": "{player} delivers a dramatic apology like the whole app depends on it.",
+      "tags": [
+        "performance",
+        "bold"
+      ]
+    },
+    {
+      "id": "vote-065",
+      "category": "vote",
+      "intensity": "medium",
+      "alcohol_optional": true,
+      "prompt": "Everyone points at the player most likely to survive a zombie movie. The chosen player picks: quick challenge or optional sip.",
+      "tags": [
+        "vote",
+        "social"
+      ]
+    },
+    {
+      "id": "vote-066",
+      "category": "vote",
+      "intensity": "medium",
+      "alcohol_optional": true,
+      "prompt": "Vote for the player most likely to survive a zombie movie. They reveal a fun fact or take an optional sip.",
+      "tags": [
+        "vote",
+        "social"
+      ]
+    },
+    {
+      "id": "vote-067",
+      "category": "vote",
+      "intensity": "medium",
+      "alcohol_optional": true,
+      "prompt": "Everyone points at the player most likely to forget the charger first on a trip. The chosen player picks: quick challenge or optional sip.",
+      "tags": [
+        "vote",
+        "social"
+      ]
+    },
+    {
+      "id": "vote-068",
+      "category": "vote",
+      "intensity": "medium",
+      "alcohol_optional": true,
+      "prompt": "Vote for the player most likely to forget the charger first on a trip. They reveal a fun fact or take an optional sip.",
+      "tags": [
+        "vote",
+        "social"
+      ]
+    },
+    {
+      "id": "vote-069",
+      "category": "vote",
+      "intensity": "medium",
+      "alcohol_optional": true,
+      "prompt": "Everyone points at the player most likely to become famous by accident. The chosen player picks: quick challenge or optional sip.",
+      "tags": [
+        "vote",
+        "social"
+      ]
+    },
+    {
+      "id": "vote-070",
+      "category": "vote",
+      "intensity": "medium",
+      "alcohol_optional": true,
+      "prompt": "Vote for the player most likely to become famous by accident. They reveal a fun fact or take an optional sip.",
+      "tags": [
+        "vote",
+        "social"
+      ]
+    },
+    {
+      "id": "vote-071",
+      "category": "vote",
+      "intensity": "medium",
+      "alcohol_optional": true,
+      "prompt": "Everyone points at the player most likely to start drama in a group chat without meaning to. The chosen player picks: quick challenge or optional sip.",
+      "tags": [
+        "vote",
+        "social"
+      ]
+    },
+    {
+      "id": "vote-072",
+      "category": "vote",
+      "intensity": "medium",
+      "alcohol_optional": true,
+      "prompt": "Vote for the player most likely to start drama in a group chat without meaning to. They reveal a fun fact or take an optional sip.",
+      "tags": [
+        "vote",
+        "social"
+      ]
+    },
+    {
+      "id": "vote-073",
+      "category": "vote",
+      "intensity": "medium",
+      "alcohol_optional": true,
+      "prompt": "Everyone points at the player most likely to win a reality show through pure chaos. The chosen player picks: quick challenge or optional sip.",
+      "tags": [
+        "vote",
+        "social"
+      ]
+    },
+    {
+      "id": "vote-074",
+      "category": "vote",
+      "intensity": "medium",
+      "alcohol_optional": true,
+      "prompt": "Vote for the player most likely to win a reality show through pure chaos. They reveal a fun fact or take an optional sip.",
+      "tags": [
+        "vote",
+        "social"
+      ]
+    },
+    {
+      "id": "vote-075",
+      "category": "vote",
+      "intensity": "medium",
+      "alcohol_optional": true,
+      "prompt": "Everyone points at the player most likely to get caught laughing at the worst moment. The chosen player picks: quick challenge or optional sip.",
+      "tags": [
+        "vote",
+        "social"
+      ]
+    },
+    {
+      "id": "vote-076",
+      "category": "vote",
+      "intensity": "medium",
+      "alcohol_optional": true,
+      "prompt": "Vote for the player most likely to get caught laughing at the worst moment. They reveal a fun fact or take an optional sip.",
+      "tags": [
+        "vote",
+        "social"
+      ]
+    },
+    {
+      "id": "vote-077",
+      "category": "vote",
+      "intensity": "medium",
+      "alcohol_optional": true,
+      "prompt": "Everyone points at the player most likely to plan the best surprise party. The chosen player picks: quick challenge or optional sip.",
+      "tags": [
+        "vote",
+        "social"
+      ]
+    },
+    {
+      "id": "vote-078",
+      "category": "vote",
+      "intensity": "medium",
+      "alcohol_optional": true,
+      "prompt": "Vote for the player most likely to plan the best surprise party. They reveal a fun fact or take an optional sip.",
+      "tags": [
+        "vote",
+        "social"
+      ]
+    },
+    {
+      "id": "vote-079",
+      "category": "vote",
+      "intensity": "medium",
+      "alcohol_optional": true,
+      "prompt": "Everyone points at the player most likely to panic first in an escape room. The chosen player picks: quick challenge or optional sip.",
+      "tags": [
+        "vote",
+        "social"
+      ]
+    },
+    {
+      "id": "vote-080",
+      "category": "vote",
+      "intensity": "medium",
+      "alcohol_optional": true,
+      "prompt": "Vote for the player most likely to panic first in an escape room. They reveal a fun fact or take an optional sip.",
+      "tags": [
+        "vote",
+        "social"
+      ]
+    },
+    {
+      "id": "vote-081",
+      "category": "vote",
+      "intensity": "medium",
+      "alcohol_optional": true,
+      "prompt": "Everyone points at the player most likely to keep a secret the longest. The chosen player picks: quick challenge or optional sip.",
+      "tags": [
+        "vote",
+        "social"
+      ]
+    },
+    {
+      "id": "vote-082",
+      "category": "vote",
+      "intensity": "medium",
+      "alcohol_optional": true,
+      "prompt": "Vote for the player most likely to keep a secret the longest. They reveal a fun fact or take an optional sip.",
+      "tags": [
+        "vote",
+        "social"
+      ]
+    },
+    {
+      "id": "vote-083",
+      "category": "vote",
+      "intensity": "medium",
+      "alcohol_optional": true,
+      "prompt": "Everyone points at the player most likely to take the longest to order food. The chosen player picks: quick challenge or optional sip.",
+      "tags": [
+        "vote",
+        "social"
+      ]
+    },
+    {
+      "id": "vote-084",
+      "category": "vote",
+      "intensity": "medium",
+      "alcohol_optional": true,
+      "prompt": "Vote for the player most likely to take the longest to order food. They reveal a fun fact or take an optional sip.",
+      "tags": [
+        "vote",
+        "social"
+      ]
+    },
+    {
+      "id": "vote-085",
+      "category": "vote",
+      "intensity": "medium",
+      "alcohol_optional": true,
+      "prompt": "Everyone points at the player most likely to have the wildest camera roll. The chosen player picks: quick challenge or optional sip.",
+      "tags": [
+        "vote",
+        "social"
+      ]
+    },
+    {
+      "id": "vote-086",
+      "category": "vote",
+      "intensity": "medium",
+      "alcohol_optional": true,
+      "prompt": "Vote for the player most likely to have the wildest camera roll. They reveal a fun fact or take an optional sip.",
+      "tags": [
+        "vote",
+        "social"
+      ]
+    },
+    {
+      "id": "vote-087",
+      "category": "vote",
+      "intensity": "medium",
+      "alcohol_optional": true,
+      "prompt": "Everyone points at the player most likely to accidentally flirt with the waiter. The chosen player picks: quick challenge or optional sip.",
+      "tags": [
+        "vote",
+        "social"
+      ]
+    },
+    {
+      "id": "vote-088",
+      "category": "vote",
+      "intensity": "medium",
+      "alcohol_optional": true,
+      "prompt": "Vote for the player most likely to accidentally flirt with the waiter. They reveal a fun fact or take an optional sip.",
+      "tags": [
+        "vote",
+        "social"
+      ]
+    },
+    {
+      "id": "vote-089",
+      "category": "vote",
+      "intensity": "medium",
+      "alcohol_optional": true,
+      "prompt": "Everyone points at the player most likely to own the most cursed screenshot collection. The chosen player picks: quick challenge or optional sip.",
+      "tags": [
+        "vote",
+        "social"
+      ]
+    },
+    {
+      "id": "vote-090",
+      "category": "vote",
+      "intensity": "medium",
+      "alcohol_optional": true,
+      "prompt": "Vote for the player most likely to own the most cursed screenshot collection. They reveal a fun fact or take an optional sip.",
+      "tags": [
+        "vote",
+        "social"
+      ]
+    },
+    {
+      "id": "vote-091",
+      "category": "vote",
+      "intensity": "medium",
+      "alcohol_optional": true,
+      "prompt": "Everyone points at the player most likely to turn a tiny problem into a dramatic speech. The chosen player picks: quick challenge or optional sip.",
+      "tags": [
+        "vote",
+        "social"
+      ]
+    },
+    {
+      "id": "vote-092",
+      "category": "vote",
+      "intensity": "medium",
+      "alcohol_optional": true,
+      "prompt": "Vote for the player most likely to turn a tiny problem into a dramatic speech. They reveal a fun fact or take an optional sip.",
+      "tags": [
+        "vote",
+        "social"
+      ]
+    },
+    {
+      "id": "vote-093",
+      "category": "vote",
+      "intensity": "medium",
+      "alcohol_optional": true,
+      "prompt": "Everyone points at the player most likely to leave everyone on read by mistake. The chosen player picks: quick challenge or optional sip.",
+      "tags": [
+        "vote",
+        "social"
+      ]
+    },
+    {
+      "id": "vote-094",
+      "category": "vote",
+      "intensity": "medium",
+      "alcohol_optional": true,
+      "prompt": "Vote for the player most likely to leave everyone on read by mistake. They reveal a fun fact or take an optional sip.",
+      "tags": [
+        "vote",
+        "social"
+      ]
+    },
+    {
+      "id": "vote-095",
+      "category": "vote",
+      "intensity": "medium",
+      "alcohol_optional": true,
+      "prompt": "Everyone points at the player most likely to create the most aggressive playlist. The chosen player picks: quick challenge or optional sip.",
+      "tags": [
+        "vote",
+        "social"
+      ]
+    },
+    {
+      "id": "vote-096",
+      "category": "vote",
+      "intensity": "medium",
+      "alcohol_optional": true,
+      "prompt": "Vote for the player most likely to create the most aggressive playlist. They reveal a fun fact or take an optional sip.",
+      "tags": [
+        "vote",
+        "social"
+      ]
+    },
+    {
+      "id": "duo-097",
+      "category": "duo",
+      "intensity": "medium",
+      "alcohol_optional": true,
+      "prompt": "Choose a partner. Together, invent a luxury perfume brand in 20 seconds.",
+      "tags": [
+        "duo",
+        "creative"
+      ]
+    },
+    {
+      "id": "duo-098",
+      "category": "duo",
+      "intensity": "medium",
+      "alcohol_optional": true,
+      "prompt": "Team up with the player on your right and invent a luxury perfume brand before the count of 10 ends.",
+      "tags": [
+        "duo",
+        "creative"
+      ]
+    },
+    {
+      "id": "duo-099",
+      "category": "duo",
+      "intensity": "medium",
+      "alcohol_optional": true,
+      "prompt": "Pick a duo partner. Both of you invent a luxury perfume brand and present it to the group.",
+      "tags": [
+        "duo",
+        "creative"
+      ]
+    },
+    {
+      "id": "duo-100",
+      "category": "duo",
+      "intensity": "medium",
+      "alcohol_optional": true,
+      "prompt": "Grab a teammate. invent a luxury perfume brand, then let the table vote if it is genius or cursed.",
+      "tags": [
+        "duo",
+        "creative"
+      ]
+    },
+    {
+      "id": "duo-101",
+      "category": "duo",
+      "intensity": "medium",
+      "alcohol_optional": true,
+      "prompt": "Choose a partner. Together, design a terrible superhero in 20 seconds.",
+      "tags": [
+        "duo",
+        "creative"
+      ]
+    },
+    {
+      "id": "duo-102",
+      "category": "duo",
+      "intensity": "medium",
+      "alcohol_optional": true,
+      "prompt": "Team up with the player on your right and design a terrible superhero before the count of 10 ends.",
+      "tags": [
+        "duo",
+        "creative"
+      ]
+    },
+    {
+      "id": "duo-103",
+      "category": "duo",
+      "intensity": "medium",
+      "alcohol_optional": true,
+      "prompt": "Pick a duo partner. Both of you design a terrible superhero and present it to the group.",
+      "tags": [
+        "duo",
+        "creative"
+      ]
+    },
+    {
+      "id": "duo-104",
+      "category": "duo",
+      "intensity": "medium",
+      "alcohol_optional": true,
+      "prompt": "Grab a teammate. design a terrible superhero, then let the table vote if it is genius or cursed.",
+      "tags": [
+        "duo",
+        "creative"
+      ]
+    },
+    {
+      "id": "duo-105",
+      "category": "duo",
+      "intensity": "medium",
+      "alcohol_optional": true,
+      "prompt": "Choose a partner. Together, pitch a road-trip movie in 20 seconds.",
+      "tags": [
+        "duo",
+        "creative"
+      ]
+    },
+    {
+      "id": "duo-106",
+      "category": "duo",
+      "intensity": "medium",
+      "alcohol_optional": true,
+      "prompt": "Team up with the player on your right and pitch a road-trip movie before the count of 10 ends.",
+      "tags": [
+        "duo",
+        "creative"
+      ]
+    },
+    {
+      "id": "duo-107",
+      "category": "duo",
+      "intensity": "medium",
+      "alcohol_optional": true,
+      "prompt": "Pick a duo partner. Both of you pitch a road-trip movie and present it to the group.",
+      "tags": [
+        "duo",
+        "creative"
+      ]
+    },
+    {
+      "id": "duo-108",
+      "category": "duo",
+      "intensity": "medium",
+      "alcohol_optional": true,
+      "prompt": "Grab a teammate. pitch a road-trip movie, then let the table vote if it is genius or cursed.",
+      "tags": [
+        "duo",
+        "creative"
+      ]
+    },
+    {
+      "id": "duo-109",
+      "category": "duo",
+      "intensity": "medium",
+      "alcohol_optional": true,
+      "prompt": "Choose a partner. Together, create a secret handshake in 20 seconds.",
+      "tags": [
+        "duo",
+        "creative"
+      ]
+    },
+    {
+      "id": "duo-110",
+      "category": "duo",
+      "intensity": "medium",
+      "alcohol_optional": true,
+      "prompt": "Team up with the player on your right and create a secret handshake before the count of 10 ends.",
+      "tags": [
+        "duo",
+        "creative"
+      ]
+    },
+    {
+      "id": "duo-111",
+      "category": "duo",
+      "intensity": "medium",
+      "alcohol_optional": true,
+      "prompt": "Pick a duo partner. Both of you create a secret handshake and present it to the group.",
+      "tags": [
+        "duo",
+        "creative"
+      ]
+    },
+    {
+      "id": "duo-112",
+      "category": "duo",
+      "intensity": "medium",
+      "alcohol_optional": true,
+      "prompt": "Grab a teammate. create a secret handshake, then let the table vote if it is genius or cursed.",
+      "tags": [
+        "duo",
+        "creative"
+      ]
+    },
+    {
+      "id": "duo-113",
+      "category": "duo",
+      "intensity": "medium",
+      "alcohol_optional": true,
+      "prompt": "Choose a partner. Together, name a suspiciously rich yacht in 20 seconds.",
+      "tags": [
+        "duo",
+        "creative"
+      ]
+    },
+    {
+      "id": "duo-114",
+      "category": "duo",
+      "intensity": "medium",
+      "alcohol_optional": true,
+      "prompt": "Team up with the player on your right and name a suspiciously rich yacht before the count of 10 ends.",
+      "tags": [
+        "duo",
+        "creative"
+      ]
+    },
+    {
+      "id": "duo-115",
+      "category": "duo",
+      "intensity": "medium",
+      "alcohol_optional": true,
+      "prompt": "Pick a duo partner. Both of you name a suspiciously rich yacht and present it to the group.",
+      "tags": [
+        "duo",
+        "creative"
+      ]
+    },
+    {
+      "id": "duo-116",
+      "category": "duo",
+      "intensity": "medium",
+      "alcohol_optional": true,
+      "prompt": "Grab a teammate. name a suspiciously rich yacht, then let the table vote if it is genius or cursed.",
+      "tags": [
+        "duo",
+        "creative"
+      ]
+    },
+    {
+      "id": "duo-117",
+      "category": "duo",
+      "intensity": "medium",
+      "alcohol_optional": true,
+      "prompt": "Choose a partner. Together, sell a fake mobile app in 20 seconds.",
+      "tags": [
+        "duo",
+        "creative"
+      ]
+    },
+    {
+      "id": "duo-118",
+      "category": "duo",
+      "intensity": "medium",
+      "alcohol_optional": true,
+      "prompt": "Team up with the player on your right and sell a fake mobile app before the count of 10 ends.",
+      "tags": [
+        "duo",
+        "creative"
+      ]
+    },
+    {
+      "id": "duo-119",
+      "category": "duo",
+      "intensity": "medium",
+      "alcohol_optional": true,
+      "prompt": "Pick a duo partner. Both of you sell a fake mobile app and present it to the group.",
+      "tags": [
+        "duo",
+        "creative"
+      ]
+    },
+    {
+      "id": "duo-120",
+      "category": "duo",
+      "intensity": "medium",
+      "alcohol_optional": true,
+      "prompt": "Grab a teammate. sell a fake mobile app, then let the table vote if it is genius or cursed.",
+      "tags": [
+        "duo",
+        "creative"
+      ]
+    },
+    {
+      "id": "duo-121",
+      "category": "duo",
+      "intensity": "medium",
+      "alcohol_optional": true,
+      "prompt": "Choose a partner. Together, write a campaign slogan for the night in 20 seconds.",
+      "tags": [
+        "duo",
+        "creative"
+      ]
+    },
+    {
+      "id": "duo-122",
+      "category": "duo",
+      "intensity": "medium",
+      "alcohol_optional": true,
+      "prompt": "Team up with the player on your right and write a campaign slogan for the night before the count of 10 ends.",
+      "tags": [
+        "duo",
+        "creative"
+      ]
+    },
+    {
+      "id": "duo-123",
+      "category": "duo",
+      "intensity": "medium",
+      "alcohol_optional": true,
+      "prompt": "Pick a duo partner. Both of you write a campaign slogan for the night and present it to the group.",
+      "tags": [
+        "duo",
+        "creative"
+      ]
+    },
+    {
+      "id": "duo-124",
+      "category": "duo",
+      "intensity": "medium",
+      "alcohol_optional": true,
+      "prompt": "Grab a teammate. write a campaign slogan for the night, then let the table vote if it is genius or cursed.",
+      "tags": [
+        "duo",
+        "creative"
+      ]
+    },
+    {
+      "id": "chaos-125",
+      "category": "chaos",
+      "intensity": "high",
+      "alcohol_optional": true,
+      "prompt": "Everyone must swap seats. Last player to do it faces the next challenge.",
+      "tags": [
+        "chaos",
+        "group"
+      ]
+    },
+    {
+      "id": "chaos-126",
+      "category": "chaos",
+      "intensity": "high",
+      "alcohol_optional": true,
+      "prompt": "Instant chaos: swap seats. Anyone who hesitates loses the round.",
+      "tags": [
+        "chaos",
+        "reaction"
+      ]
+    },
+    {
+      "id": "chaos-127",
+      "category": "chaos",
+      "intensity": "high",
+      "alcohol_optional": true,
+      "prompt": "Group challenge: swap seats without arguing. First complaint loses.",
+      "tags": [
+        "chaos",
+        "group"
+      ]
+    },
+    {
+      "id": "chaos-128",
+      "category": "chaos",
+      "intensity": "high",
+      "alcohol_optional": true,
+      "prompt": "On this card, everyone must swap seats in silence. Break the rule and do a challenge.",
+      "tags": [
+        "chaos",
+        "silence"
+      ]
+    },
+    {
+      "id": "chaos-129",
+      "category": "chaos",
+      "intensity": "high",
+      "alcohol_optional": true,
+      "prompt": "Everyone must trade places with the player across from them. Last player to do it faces the next challenge.",
+      "tags": [
+        "chaos",
+        "group"
+      ]
+    },
+    {
+      "id": "chaos-130",
+      "category": "chaos",
+      "intensity": "high",
+      "alcohol_optional": true,
+      "prompt": "Instant chaos: trade places with the player across from them. Anyone who hesitates loses the round.",
+      "tags": [
+        "chaos",
+        "reaction"
+      ]
+    },
+    {
+      "id": "chaos-131",
+      "category": "chaos",
+      "intensity": "high",
+      "alcohol_optional": true,
+      "prompt": "Group challenge: trade places with the player across from them without arguing. First complaint loses.",
+      "tags": [
+        "chaos",
+        "group"
+      ]
+    },
+    {
+      "id": "chaos-132",
+      "category": "chaos",
+      "intensity": "high",
+      "alcohol_optional": true,
+      "prompt": "On this card, everyone must trade places with the player across from them in silence. Break the rule and do a challenge.",
+      "tags": [
+        "chaos",
+        "silence"
+      ]
+    },
+    {
+      "id": "chaos-133",
+      "category": "chaos",
+      "intensity": "high",
+      "alcohol_optional": true,
+      "prompt": "Everyone must freeze in the most dramatic pose possible. Last player to do it faces the next challenge.",
+      "tags": [
+        "chaos",
+        "group"
+      ]
+    },
+    {
+      "id": "chaos-134",
+      "category": "chaos",
+      "intensity": "high",
+      "alcohol_optional": true,
+      "prompt": "Instant chaos: freeze in the most dramatic pose possible. Anyone who hesitates loses the round.",
+      "tags": [
+        "chaos",
+        "reaction"
+      ]
+    },
+    {
+      "id": "chaos-135",
+      "category": "chaos",
+      "intensity": "high",
+      "alcohol_optional": true,
+      "prompt": "Group challenge: freeze in the most dramatic pose possible without arguing. First complaint loses.",
+      "tags": [
+        "chaos",
+        "group"
+      ]
+    },
+    {
+      "id": "chaos-136",
+      "category": "chaos",
+      "intensity": "high",
+      "alcohol_optional": true,
+      "prompt": "On this card, everyone must freeze in the most dramatic pose possible in silence. Break the rule and do a challenge.",
+      "tags": [
+        "chaos",
+        "silence"
+      ]
+    },
+    {
+      "id": "chaos-137",
+      "category": "chaos",
+      "intensity": "high",
+      "alcohol_optional": true,
+      "prompt": "Everyone must speak only in questions. Last player to do it faces the next challenge.",
+      "tags": [
+        "chaos",
+        "group"
+      ]
+    },
+    {
+      "id": "chaos-138",
+      "category": "chaos",
+      "intensity": "high",
+      "alcohol_optional": true,
+      "prompt": "Instant chaos: speak only in questions. Anyone who hesitates loses the round.",
+      "tags": [
+        "chaos",
+        "reaction"
+      ]
+    },
+    {
+      "id": "chaos-139",
+      "category": "chaos",
+      "intensity": "high",
+      "alcohol_optional": true,
+      "prompt": "Group challenge: speak only in questions without arguing. First complaint loses.",
+      "tags": [
+        "chaos",
+        "group"
+      ]
+    },
+    {
+      "id": "chaos-140",
+      "category": "chaos",
+      "intensity": "high",
+      "alcohol_optional": true,
+      "prompt": "On this card, everyone must speak only in questions in silence. Break the rule and do a challenge.",
+      "tags": [
+        "chaos",
+        "silence"
+      ]
+    },
+    {
+      "id": "chaos-141",
+      "category": "chaos",
+      "intensity": "high",
+      "alcohol_optional": true,
+      "prompt": "Everyone must keep one hand on their head. Last player to do it faces the next challenge.",
+      "tags": [
+        "chaos",
+        "group"
+      ]
+    },
+    {
+      "id": "chaos-142",
+      "category": "chaos",
+      "intensity": "high",
+      "alcohol_optional": true,
+      "prompt": "Instant chaos: keep one hand on their head. Anyone who hesitates loses the round.",
+      "tags": [
+        "chaos",
+        "reaction"
+      ]
+    },
+    {
+      "id": "chaos-143",
+      "category": "chaos",
+      "intensity": "high",
+      "alcohol_optional": true,
+      "prompt": "Group challenge: keep one hand on their head without arguing. First complaint loses.",
+      "tags": [
+        "chaos",
+        "group"
+      ]
+    },
+    {
+      "id": "chaos-144",
+      "category": "chaos",
+      "intensity": "high",
+      "alcohol_optional": true,
+      "prompt": "On this card, everyone must keep one hand on their head in silence. Break the rule and do a challenge.",
+      "tags": [
+        "chaos",
+        "silence"
+      ]
+    },
+    {
+      "id": "chaos-145",
+      "category": "chaos",
+      "intensity": "high",
+      "alcohol_optional": true,
+      "prompt": "Everyone must form a line by birthday month. Last player to do it faces the next challenge.",
+      "tags": [
+        "chaos",
+        "group"
+      ]
+    },
+    {
+      "id": "chaos-146",
+      "category": "chaos",
+      "intensity": "high",
+      "alcohol_optional": true,
+      "prompt": "Instant chaos: form a line by birthday month. Anyone who hesitates loses the round.",
+      "tags": [
+        "chaos",
+        "reaction"
+      ]
+    },
+    {
+      "id": "chaos-147",
+      "category": "chaos",
+      "intensity": "high",
+      "alcohol_optional": true,
+      "prompt": "Group challenge: form a line by birthday month without arguing. First complaint loses.",
+      "tags": [
+        "chaos",
+        "group"
+      ]
+    },
+    {
+      "id": "chaos-148",
+      "category": "chaos",
+      "intensity": "high",
+      "alcohol_optional": true,
+      "prompt": "On this card, everyone must form a line by birthday month in silence. Break the rule and do a challenge.",
+      "tags": [
+        "chaos",
+        "silence"
+      ]
+    },
+    {
+      "id": "chaos-149",
+      "category": "chaos",
+      "intensity": "high",
+      "alcohol_optional": true,
+      "prompt": "Everyone must pick a team captain. Last player to do it faces the next challenge.",
+      "tags": [
+        "chaos",
+        "group"
+      ]
+    },
+    {
+      "id": "chaos-150",
+      "category": "chaos",
+      "intensity": "high",
+      "alcohol_optional": true,
+      "prompt": "Instant chaos: pick a team captain. Anyone who hesitates loses the round.",
+      "tags": [
+        "chaos",
+        "reaction"
+      ]
+    },
+    {
+      "id": "chaos-151",
+      "category": "chaos",
+      "intensity": "high",
+      "alcohol_optional": true,
+      "prompt": "Group challenge: pick a team captain without arguing. First complaint loses.",
+      "tags": [
+        "chaos",
+        "group"
+      ]
+    },
+    {
+      "id": "chaos-152",
+      "category": "chaos",
+      "intensity": "high",
+      "alcohol_optional": true,
+      "prompt": "On this card, everyone must pick a team captain in silence. Break the rule and do a challenge.",
+      "tags": [
+        "chaos",
+        "silence"
+      ]
+    },
+    {
+      "id": "chaos-153",
+      "category": "chaos",
+      "intensity": "high",
+      "alcohol_optional": true,
+      "prompt": "Everyone must stand up and spin once. Last player to do it faces the next challenge.",
+      "tags": [
+        "chaos",
+        "group"
+      ]
+    },
+    {
+      "id": "chaos-154",
+      "category": "chaos",
+      "intensity": "high",
+      "alcohol_optional": true,
+      "prompt": "Instant chaos: stand up and spin once. Anyone who hesitates loses the round.",
+      "tags": [
+        "chaos",
+        "reaction"
+      ]
+    },
+    {
+      "id": "chaos-155",
+      "category": "chaos",
+      "intensity": "high",
+      "alcohol_optional": true,
+      "prompt": "Group challenge: stand up and spin once without arguing. First complaint loses.",
+      "tags": [
+        "chaos",
+        "group"
+      ]
+    },
+    {
+      "id": "chaos-156",
+      "category": "chaos",
+      "intensity": "high",
+      "alcohol_optional": true,
+      "prompt": "On this card, everyone must stand up and spin once in silence. Break the rule and do a challenge.",
+      "tags": [
+        "chaos",
+        "silence"
+      ]
+    },
+    {
+      "id": "speed-157",
+      "category": "speed",
+      "intensity": "medium",
+      "alcohol_optional": true,
+      "prompt": "{player} has 5 seconds to name 3 movies you can quote.",
+      "tags": [
+        "speed",
+        "trivia"
+      ]
+    },
+    {
+      "id": "speed-158",
+      "category": "speed",
+      "intensity": "medium",
+      "alcohol_optional": true,
+      "prompt": "Rapid fire: {player} names 2 movies you can quote before the table finishes counting to five.",
+      "tags": [
+        "speed",
+        "trivia"
+      ]
+    },
+    {
+      "id": "speed-159",
+      "category": "speed",
+      "intensity": "medium",
+      "alcohol_optional": true,
+      "prompt": "{player} starts immediately: list 3 movies you can quote or lose the round.",
+      "tags": [
+        "speed",
+        "pressure"
+      ]
+    },
+    {
+      "id": "speed-160",
+      "category": "speed",
+      "intensity": "medium",
+      "alcohol_optional": true,
+      "prompt": "Speed round for {player}: give 2 movies you can quote with no repeats.",
+      "tags": [
+        "speed",
+        "pressure"
+      ]
+    },
+    {
+      "id": "speed-161",
+      "category": "speed",
+      "intensity": "medium",
+      "alcohol_optional": true,
+      "prompt": "{player} has 5 seconds to name 3 reasons to cancel plans.",
+      "tags": [
+        "speed",
+        "trivia"
+      ]
+    },
+    {
+      "id": "speed-162",
+      "category": "speed",
+      "intensity": "medium",
+      "alcohol_optional": true,
+      "prompt": "Rapid fire: {player} names 2 reasons to cancel plans before the table finishes counting to five.",
+      "tags": [
+        "speed",
+        "trivia"
+      ]
+    },
+    {
+      "id": "speed-163",
+      "category": "speed",
+      "intensity": "medium",
+      "alcohol_optional": true,
+      "prompt": "{player} starts immediately: list 3 reasons to cancel plans or lose the round.",
+      "tags": [
+        "speed",
+        "pressure"
+      ]
+    },
+    {
+      "id": "speed-164",
+      "category": "speed",
+      "intensity": "medium",
+      "alcohol_optional": true,
+      "prompt": "Speed round for {player}: give 2 reasons to cancel plans with no repeats.",
+      "tags": [
+        "speed",
+        "pressure"
+      ]
+    },
+    {
+      "id": "speed-165",
+      "category": "speed",
+      "intensity": "medium",
+      "alcohol_optional": true,
+      "prompt": "{player} has 5 seconds to name 3 things that do not belong at a party.",
+      "tags": [
+        "speed",
+        "trivia"
+      ]
+    },
+    {
+      "id": "speed-166",
+      "category": "speed",
+      "intensity": "medium",
+      "alcohol_optional": true,
+      "prompt": "Rapid fire: {player} names 2 things that do not belong at a party before the table finishes counting to five.",
+      "tags": [
+        "speed",
+        "trivia"
+      ]
+    },
+    {
+      "id": "speed-167",
+      "category": "speed",
+      "intensity": "medium",
+      "alcohol_optional": true,
+      "prompt": "{player} starts immediately: list 3 things that do not belong at a party or lose the round.",
+      "tags": [
+        "speed",
+        "pressure"
+      ]
+    },
+    {
+      "id": "speed-168",
+      "category": "speed",
+      "intensity": "medium",
+      "alcohol_optional": true,
+      "prompt": "Speed round for {player}: give 2 things that do not belong at a party with no repeats.",
+      "tags": [
+        "speed",
+        "pressure"
+      ]
+    },
+    {
+      "id": "speed-169",
+      "category": "speed",
+      "intensity": "medium",
+      "alcohol_optional": true,
+      "prompt": "{player} has 5 seconds to name 3 excuses for being late.",
+      "tags": [
+        "speed",
+        "trivia"
+      ]
+    },
+    {
+      "id": "speed-170",
+      "category": "speed",
+      "intensity": "medium",
+      "alcohol_optional": true,
+      "prompt": "Rapid fire: {player} names 2 excuses for being late before the table finishes counting to five.",
+      "tags": [
+        "speed",
+        "trivia"
+      ]
+    },
+    {
+      "id": "speed-171",
+      "category": "speed",
+      "intensity": "medium",
+      "alcohol_optional": true,
+      "prompt": "{player} starts immediately: list 3 excuses for being late or lose the round.",
+      "tags": [
+        "speed",
+        "pressure"
+      ]
+    },
+    {
+      "id": "speed-172",
+      "category": "speed",
+      "intensity": "medium",
+      "alcohol_optional": true,
+      "prompt": "Speed round for {player}: give 2 excuses for being late with no repeats.",
+      "tags": [
+        "speed",
+        "pressure"
+      ]
+    },
+    {
+      "id": "speed-173",
+      "category": "speed",
+      "intensity": "medium",
+      "alcohol_optional": true,
+      "prompt": "{player} has 5 seconds to name 3 famous duos.",
+      "tags": [
+        "speed",
+        "trivia"
+      ]
+    },
+    {
+      "id": "speed-174",
+      "category": "speed",
+      "intensity": "medium",
+      "alcohol_optional": true,
+      "prompt": "Rapid fire: {player} names 2 famous duos before the table finishes counting to five.",
+      "tags": [
+        "speed",
+        "trivia"
+      ]
+    },
+    {
+      "id": "speed-175",
+      "category": "speed",
+      "intensity": "medium",
+      "alcohol_optional": true,
+      "prompt": "{player} starts immediately: list 3 famous duos or lose the round.",
+      "tags": [
+        "speed",
+        "pressure"
+      ]
+    },
+    {
+      "id": "speed-176",
+      "category": "speed",
+      "intensity": "medium",
+      "alcohol_optional": true,
+      "prompt": "Speed round for {player}: give 2 famous duos with no repeats.",
+      "tags": [
+        "speed",
+        "pressure"
+      ]
+    },
+    {
+      "id": "speed-177",
+      "category": "speed",
+      "intensity": "medium",
+      "alcohol_optional": true,
+      "prompt": "{player} has 5 seconds to name 3 songs everyone knows.",
+      "tags": [
+        "speed",
+        "trivia"
+      ]
+    },
+    {
+      "id": "speed-178",
+      "category": "speed",
+      "intensity": "medium",
+      "alcohol_optional": true,
+      "prompt": "Rapid fire: {player} names 2 songs everyone knows before the table finishes counting to five.",
+      "tags": [
+        "speed",
+        "trivia"
+      ]
+    },
+    {
+      "id": "speed-179",
+      "category": "speed",
+      "intensity": "medium",
+      "alcohol_optional": true,
+      "prompt": "{player} starts immediately: list 3 songs everyone knows or lose the round.",
+      "tags": [
+        "speed",
+        "pressure"
+      ]
+    },
+    {
+      "id": "speed-180",
+      "category": "speed",
+      "intensity": "medium",
+      "alcohol_optional": true,
+      "prompt": "Speed round for {player}: give 2 songs everyone knows with no repeats.",
+      "tags": [
+        "speed",
+        "pressure"
+      ]
+    },
+    {
+      "id": "speed-181",
+      "category": "speed",
+      "intensity": "medium",
+      "alcohol_optional": true,
+      "prompt": "{player} has 5 seconds to name 3 red flags on a first date.",
+      "tags": [
+        "speed",
+        "trivia"
+      ]
+    },
+    {
+      "id": "speed-182",
+      "category": "speed",
+      "intensity": "medium",
+      "alcohol_optional": true,
+      "prompt": "Rapid fire: {player} names 2 red flags on a first date before the table finishes counting to five.",
+      "tags": [
+        "speed",
+        "trivia"
+      ]
+    },
+    {
+      "id": "speed-183",
+      "category": "speed",
+      "intensity": "medium",
+      "alcohol_optional": true,
+      "prompt": "{player} starts immediately: list 3 red flags on a first date or lose the round.",
+      "tags": [
+        "speed",
+        "pressure"
+      ]
+    },
+    {
+      "id": "speed-184",
+      "category": "speed",
+      "intensity": "medium",
+      "alcohol_optional": true,
+      "prompt": "Speed round for {player}: give 2 red flags on a first date with no repeats.",
+      "tags": [
+        "speed",
+        "pressure"
+      ]
+    },
+    {
+      "id": "story-185",
+      "category": "story",
+      "intensity": "low",
+      "alcohol_optional": true,
+      "prompt": "{player} tells the group about the weirdest thing they believed as a kid in under 20 seconds.",
+      "tags": [
+        "story",
+        "talk"
+      ]
+    },
+    {
+      "id": "story-186",
+      "category": "story",
+      "intensity": "low",
+      "alcohol_optional": true,
+      "prompt": "{player} shares the weirdest thing they believed as a kid, but makes the ending sound heroic.",
+      "tags": [
+        "story",
+        "creative"
+      ]
+    },
+    {
+      "id": "story-187",
+      "category": "story",
+      "intensity": "low",
+      "alcohol_optional": true,
+      "prompt": "{player} explains the weirdest thing they believed as a kid as if it were breaking news.",
+      "tags": [
+        "story",
+        "creative"
+      ]
+    },
+    {
+      "id": "story-188",
+      "category": "story",
+      "intensity": "low",
+      "alcohol_optional": true,
+      "prompt": "{player} turns the weirdest thing they believed as a kid into a dramatic trailer voice-over.",
+      "tags": [
+        "story",
+        "creative"
+      ]
+    },
+    {
+      "id": "story-189",
+      "category": "story",
+      "intensity": "low",
+      "alcohol_optional": true,
+      "prompt": "{player} tells the group about their most chaotic school moment in under 20 seconds.",
+      "tags": [
+        "story",
+        "talk"
+      ]
+    },
+    {
+      "id": "story-190",
+      "category": "story",
+      "intensity": "low",
+      "alcohol_optional": true,
+      "prompt": "{player} shares their most chaotic school moment, but makes the ending sound heroic.",
+      "tags": [
+        "story",
+        "creative"
+      ]
+    },
+    {
+      "id": "story-191",
+      "category": "story",
+      "intensity": "low",
+      "alcohol_optional": true,
+      "prompt": "{player} explains their most chaotic school moment as if it were breaking news.",
+      "tags": [
+        "story",
+        "creative"
+      ]
+    },
+    {
+      "id": "story-192",
+      "category": "story",
+      "intensity": "low",
+      "alcohol_optional": true,
+      "prompt": "{player} turns their most chaotic school moment into a dramatic trailer voice-over.",
+      "tags": [
+        "story",
+        "creative"
+      ]
+    },
+    {
+      "id": "story-193",
+      "category": "story",
+      "intensity": "low",
+      "alcohol_optional": true,
+      "prompt": "{player} tells the group about a trip that almost went wrong in under 20 seconds.",
+      "tags": [
+        "story",
+        "talk"
+      ]
+    },
+    {
+      "id": "story-194",
+      "category": "story",
+      "intensity": "low",
+      "alcohol_optional": true,
+      "prompt": "{player} shares a trip that almost went wrong, but makes the ending sound heroic.",
+      "tags": [
+        "story",
+        "creative"
+      ]
+    },
+    {
+      "id": "story-195",
+      "category": "story",
+      "intensity": "low",
+      "alcohol_optional": true,
+      "prompt": "{player} explains a trip that almost went wrong as if it were breaking news.",
+      "tags": [
+        "story",
+        "creative"
+      ]
+    },
+    {
+      "id": "story-196",
+      "category": "story",
+      "intensity": "low",
+      "alcohol_optional": true,
+      "prompt": "{player} turns a trip that almost went wrong into a dramatic trailer voice-over.",
+      "tags": [
+        "story",
+        "creative"
+      ]
+    },
+    {
+      "id": "story-197",
+      "category": "story",
+      "intensity": "low",
+      "alcohol_optional": true,
+      "prompt": "{player} tells the group about the best surprise they ever pulled off in under 20 seconds.",
+      "tags": [
+        "story",
+        "talk"
+      ]
+    },
+    {
+      "id": "story-198",
+      "category": "story",
+      "intensity": "low",
+      "alcohol_optional": true,
+      "prompt": "{player} shares the best surprise they ever pulled off, but makes the ending sound heroic.",
+      "tags": [
+        "story",
+        "creative"
+      ]
+    },
+    {
+      "id": "story-199",
+      "category": "story",
+      "intensity": "low",
+      "alcohol_optional": true,
+      "prompt": "{player} explains the best surprise they ever pulled off as if it were breaking news.",
+      "tags": [
+        "story",
+        "creative"
+      ]
+    },
+    {
+      "id": "story-200",
+      "category": "story",
+      "intensity": "low",
+      "alcohol_optional": true,
+      "prompt": "{player} turns the best surprise they ever pulled off into a dramatic trailer voice-over.",
+      "tags": [
+        "story",
+        "creative"
+      ]
+    },
+    {
+      "id": "story-201",
+      "category": "story",
+      "intensity": "low",
+      "alcohol_optional": true,
+      "prompt": "{player} tells the group about their funniest bad idea in under 20 seconds.",
+      "tags": [
+        "story",
+        "talk"
+      ]
+    },
+    {
+      "id": "story-202",
+      "category": "story",
+      "intensity": "low",
+      "alcohol_optional": true,
+      "prompt": "{player} shares their funniest bad idea, but makes the ending sound heroic.",
+      "tags": [
+        "story",
+        "creative"
+      ]
+    },
+    {
+      "id": "story-203",
+      "category": "story",
+      "intensity": "low",
+      "alcohol_optional": true,
+      "prompt": "{player} explains their funniest bad idea as if it were breaking news.",
+      "tags": [
+        "story",
+        "creative"
+      ]
+    },
+    {
+      "id": "story-204",
+      "category": "story",
+      "intensity": "low",
+      "alcohol_optional": true,
+      "prompt": "{player} turns their funniest bad idea into a dramatic trailer voice-over.",
+      "tags": [
+        "story",
+        "creative"
+      ]
+    },
+    {
+      "id": "story-205",
+      "category": "story",
+      "intensity": "low",
+      "alcohol_optional": true,
+      "prompt": "{player} tells the group about the most awkward public moment they survived in under 20 seconds.",
+      "tags": [
+        "story",
+        "talk"
+      ]
+    },
+    {
+      "id": "story-206",
+      "category": "story",
+      "intensity": "low",
+      "alcohol_optional": true,
+      "prompt": "{player} shares the most awkward public moment they survived, but makes the ending sound heroic.",
+      "tags": [
+        "story",
+        "creative"
+      ]
+    },
+    {
+      "id": "story-207",
+      "category": "story",
+      "intensity": "low",
+      "alcohol_optional": true,
+      "prompt": "{player} explains the most awkward public moment they survived as if it were breaking news.",
+      "tags": [
+        "story",
+        "creative"
+      ]
+    },
+    {
+      "id": "story-208",
+      "category": "story",
+      "intensity": "low",
+      "alcohol_optional": true,
+      "prompt": "{player} turns the most awkward public moment they survived into a dramatic trailer voice-over.",
+      "tags": [
+        "story",
+        "creative"
+      ]
+    },
+    {
+      "id": "group-209",
+      "category": "group",
+      "intensity": "medium",
+      "alcohol_optional": true,
+      "prompt": "The whole group has 20 seconds to build the best team name. If you fail, everyone does a mini challenge.",
+      "tags": [
+        "group",
+        "debate"
+      ]
+    },
+    {
+      "id": "group-210",
+      "category": "group",
+      "intensity": "medium",
+      "alcohol_optional": true,
+      "prompt": "Group task: build the best team name with one final answer only.",
+      "tags": [
+        "group",
+        "debate"
+      ]
+    },
+    {
+      "id": "group-211",
+      "category": "group",
+      "intensity": "medium",
+      "alcohol_optional": true,
+      "prompt": "Everyone joins in: build the best team name before the next swipe.",
+      "tags": [
+        "group",
+        "timed"
+      ]
+    },
+    {
+      "id": "group-212",
+      "category": "group",
+      "intensity": "medium",
+      "alcohol_optional": true,
+      "prompt": "The table must build the best team name unanimously. No consensus means chaos.",
+      "tags": [
+        "group",
+        "consensus"
+      ]
+    },
+    {
+      "id": "group-213",
+      "category": "group",
+      "intensity": "medium",
+      "alcohol_optional": true,
+      "prompt": "The whole group has 20 seconds to agree on one song that saves any playlist. If you fail, everyone does a mini challenge.",
+      "tags": [
+        "group",
+        "debate"
+      ]
+    },
+    {
+      "id": "group-214",
+      "category": "group",
+      "intensity": "medium",
+      "alcohol_optional": true,
+      "prompt": "Group task: agree on one song that saves any playlist with one final answer only.",
+      "tags": [
+        "group",
+        "debate"
+      ]
+    },
+    {
+      "id": "group-215",
+      "category": "group",
+      "intensity": "medium",
+      "alcohol_optional": true,
+      "prompt": "Everyone joins in: agree on one song that saves any playlist before the next swipe.",
+      "tags": [
+        "group",
+        "timed"
+      ]
+    },
+    {
+      "id": "group-216",
+      "category": "group",
+      "intensity": "medium",
+      "alcohol_optional": true,
+      "prompt": "The table must agree on one song that saves any playlist unanimously. No consensus means chaos.",
+      "tags": [
+        "group",
+        "consensus"
+      ]
+    },
+    {
+      "id": "group-217",
+      "category": "group",
+      "intensity": "medium",
+      "alcohol_optional": true,
+      "prompt": "The whole group has 20 seconds to pick the most chaotic fictional roommate. If you fail, everyone does a mini challenge.",
+      "tags": [
+        "group",
+        "debate"
+      ]
+    },
+    {
+      "id": "group-218",
+      "category": "group",
+      "intensity": "medium",
+      "alcohol_optional": true,
+      "prompt": "Group task: pick the most chaotic fictional roommate with one final answer only.",
+      "tags": [
+        "group",
+        "debate"
+      ]
+    },
+    {
+      "id": "group-219",
+      "category": "group",
+      "intensity": "medium",
+      "alcohol_optional": true,
+      "prompt": "Everyone joins in: pick the most chaotic fictional roommate before the next swipe.",
+      "tags": [
+        "group",
+        "timed"
+      ]
+    },
+    {
+      "id": "group-220",
+      "category": "group",
+      "intensity": "medium",
+      "alcohol_optional": true,
+      "prompt": "The table must pick the most chaotic fictional roommate unanimously. No consensus means chaos.",
+      "tags": [
+        "group",
+        "consensus"
+      ]
+    },
+    {
+      "id": "group-221",
+      "category": "group",
+      "intensity": "medium",
+      "alcohol_optional": true,
+      "prompt": "The whole group has 20 seconds to choose the worst possible vacation spot. If you fail, everyone does a mini challenge.",
+      "tags": [
+        "group",
+        "debate"
+      ]
+    },
+    {
+      "id": "group-222",
+      "category": "group",
+      "intensity": "medium",
+      "alcohol_optional": true,
+      "prompt": "Group task: choose the worst possible vacation spot with one final answer only.",
+      "tags": [
+        "group",
+        "debate"
+      ]
+    },
+    {
+      "id": "group-223",
+      "category": "group",
+      "intensity": "medium",
+      "alcohol_optional": true,
+      "prompt": "Everyone joins in: choose the worst possible vacation spot before the next swipe.",
+      "tags": [
+        "group",
+        "timed"
+      ]
+    },
+    {
+      "id": "group-224",
+      "category": "group",
+      "intensity": "medium",
+      "alcohol_optional": true,
+      "prompt": "The table must choose the worst possible vacation spot unanimously. No consensus means chaos.",
+      "tags": [
+        "group",
+        "consensus"
+      ]
+    },
+    {
+      "id": "group-225",
+      "category": "group",
+      "intensity": "medium",
+      "alcohol_optional": true,
+      "prompt": "The whole group has 20 seconds to decide which snack wins every time. If you fail, everyone does a mini challenge.",
+      "tags": [
+        "group",
+        "debate"
+      ]
+    },
+    {
+      "id": "group-226",
+      "category": "group",
+      "intensity": "medium",
+      "alcohol_optional": true,
+      "prompt": "Group task: decide which snack wins every time with one final answer only.",
+      "tags": [
+        "group",
+        "debate"
+      ]
+    },
+    {
+      "id": "group-227",
+      "category": "group",
+      "intensity": "medium",
+      "alcohol_optional": true,
+      "prompt": "Everyone joins in: decide which snack wins every time before the next swipe.",
+      "tags": [
+        "group",
+        "timed"
+      ]
+    },
+    {
+      "id": "group-228",
+      "category": "group",
+      "intensity": "medium",
+      "alcohol_optional": true,
+      "prompt": "The table must decide which snack wins every time unanimously. No consensus means chaos.",
+      "tags": [
+        "group",
+        "consensus"
+      ]
+    },
+    {
+      "id": "group-229",
+      "category": "group",
+      "intensity": "medium",
+      "alcohol_optional": true,
+      "prompt": "The whole group has 20 seconds to settle the best late-night food order. If you fail, everyone does a mini challenge.",
+      "tags": [
+        "group",
+        "debate"
+      ]
+    },
+    {
+      "id": "group-230",
+      "category": "group",
+      "intensity": "medium",
+      "alcohol_optional": true,
+      "prompt": "Group task: settle the best late-night food order with one final answer only.",
+      "tags": [
+        "group",
+        "debate"
+      ]
+    },
+    {
+      "id": "group-231",
+      "category": "group",
+      "intensity": "medium",
+      "alcohol_optional": true,
+      "prompt": "Everyone joins in: settle the best late-night food order before the next swipe.",
+      "tags": [
+        "group",
+        "timed"
+      ]
+    },
+    {
+      "id": "group-232",
+      "category": "group",
+      "intensity": "medium",
+      "alcohol_optional": true,
+      "prompt": "The table must settle the best late-night food order unanimously. No consensus means chaos.",
+      "tags": [
+        "group",
+        "consensus"
+      ]
+    },
+    {
+      "id": "group-233",
+      "category": "group",
+      "intensity": "medium",
+      "alcohol_optional": true,
+      "prompt": "The whole group has 20 seconds to elect the night's unofficial DJ. If you fail, everyone does a mini challenge.",
+      "tags": [
+        "group",
+        "debate"
+      ]
+    },
+    {
+      "id": "group-234",
+      "category": "group",
+      "intensity": "medium",
+      "alcohol_optional": true,
+      "prompt": "Group task: elect the night's unofficial DJ with one final answer only.",
+      "tags": [
+        "group",
+        "debate"
+      ]
+    },
+    {
+      "id": "group-235",
+      "category": "group",
+      "intensity": "medium",
+      "alcohol_optional": true,
+      "prompt": "Everyone joins in: elect the night's unofficial DJ before the next swipe.",
+      "tags": [
+        "group",
+        "timed"
+      ]
+    },
+    {
+      "id": "group-236",
+      "category": "group",
+      "intensity": "medium",
+      "alcohol_optional": true,
+      "prompt": "The table must elect the night's unofficial DJ unanimously. No consensus means chaos.",
+      "tags": [
+        "group",
+        "consensus"
+      ]
+    },
+    {
+      "id": "elite-237",
+      "category": "elite",
+      "intensity": "high",
+      "alcohol_optional": true,
+      "prompt": "Elite card: {player} must show a non-private recent message preview to the group, or pick a harder challenge.",
+      "tags": [
+        "elite",
+        "pressure"
+      ]
+    },
+    {
+      "id": "elite-238",
+      "category": "elite",
+      "intensity": "high",
+      "alcohol_optional": true,
+      "prompt": "High stakes: {player} will show a non-private recent message preview to the group, unless they choose an optional sip and a backup challenge.",
+      "tags": [
+        "elite",
+        "choice"
+      ]
+    },
+    {
+      "id": "elite-239",
+      "category": "elite",
+      "intensity": "high",
+      "alcohol_optional": true,
+      "prompt": "Spotlight card: {player} can show a non-private recent message preview to the group for bragging rights, or refuse and face chaos.",
+      "tags": [
+        "elite",
+        "spotlight"
+      ]
+    },
+    {
+      "id": "elite-240",
+      "category": "elite",
+      "intensity": "high",
+      "alcohol_optional": true,
+      "prompt": "Pressure play: {player} has to show a non-private recent message preview to the group or let the group choose a challenge.",
+      "tags": [
+        "elite",
+        "group"
+      ]
+    },
+    {
+      "id": "elite-241",
+      "category": "elite",
+      "intensity": "high",
+      "alcohol_optional": true,
+      "prompt": "Elite card: {player} must hand their phone to the player beside them for one minute, or pick a harder challenge.",
+      "tags": [
+        "elite",
+        "pressure"
+      ]
+    },
+    {
+      "id": "elite-242",
+      "category": "elite",
+      "intensity": "high",
+      "alcohol_optional": true,
+      "prompt": "High stakes: {player} will hand their phone to the player beside them for one minute, unless they choose an optional sip and a backup challenge.",
+      "tags": [
+        "elite",
+        "choice"
+      ]
+    },
+    {
+      "id": "elite-243",
+      "category": "elite",
+      "intensity": "high",
+      "alcohol_optional": true,
+      "prompt": "Spotlight card: {player} can hand their phone to the player beside them for one minute for bragging rights, or refuse and face chaos.",
+      "tags": [
+        "elite",
+        "spotlight"
+      ]
+    },
+    {
+      "id": "elite-244",
+      "category": "elite",
+      "intensity": "high",
+      "alcohol_optional": true,
+      "prompt": "Pressure play: {player} has to hand their phone to the player beside them for one minute or let the group choose a challenge.",
+      "tags": [
+        "elite",
+        "group"
+      ]
+    },
+    {
+      "id": "elite-245",
+      "category": "elite",
+      "intensity": "high",
+      "alcohol_optional": true,
+      "prompt": "Elite card: {player} must reveal a hot take nobody here expects, or pick a harder challenge.",
+      "tags": [
+        "elite",
+        "pressure"
+      ]
+    },
+    {
+      "id": "elite-246",
+      "category": "elite",
+      "intensity": "high",
+      "alcohol_optional": true,
+      "prompt": "High stakes: {player} will reveal a hot take nobody here expects, unless they choose an optional sip and a backup challenge.",
+      "tags": [
+        "elite",
+        "choice"
+      ]
+    },
+    {
+      "id": "elite-247",
+      "category": "elite",
+      "intensity": "high",
+      "alcohol_optional": true,
+      "prompt": "Spotlight card: {player} can reveal a hot take nobody here expects for bragging rights, or refuse and face chaos.",
+      "tags": [
+        "elite",
+        "spotlight"
+      ]
+    },
+    {
+      "id": "elite-248",
+      "category": "elite",
+      "intensity": "high",
+      "alcohol_optional": true,
+      "prompt": "Pressure play: {player} has to reveal a hot take nobody here expects or let the group choose a challenge.",
+      "tags": [
+        "elite",
+        "group"
+      ]
+    },
+    {
+      "id": "elite-249",
+      "category": "elite",
+      "intensity": "high",
+      "alcohol_optional": true,
+      "prompt": "Elite card: {player} must let the group assign them a bold challenge, or pick a harder challenge.",
+      "tags": [
+        "elite",
+        "pressure"
+      ]
+    },
+    {
+      "id": "elite-250",
+      "category": "elite",
+      "intensity": "high",
+      "alcohol_optional": true,
+      "prompt": "High stakes: {player} will let the group assign them a bold challenge, unless they choose an optional sip and a backup challenge.",
+      "tags": [
+        "elite",
+        "choice"
+      ]
+    },
+    {
+      "id": "elite-251",
+      "category": "elite",
+      "intensity": "high",
+      "alcohol_optional": true,
+      "prompt": "Spotlight card: {player} can let the group assign them a bold challenge for bragging rights, or refuse and face chaos.",
+      "tags": [
+        "elite",
+        "spotlight"
+      ]
+    },
+    {
+      "id": "elite-252",
+      "category": "elite",
+      "intensity": "high",
+      "alcohol_optional": true,
+      "prompt": "Pressure play: {player} has to let the group assign them a bold challenge or let the group choose a challenge.",
+      "tags": [
+        "elite",
+        "group"
+      ]
+    },
+    {
+      "id": "elite-253",
+      "category": "elite",
+      "intensity": "high",
+      "alcohol_optional": true,
+      "prompt": "Elite card: {player} must confess the most random thing in their notes app, or pick a harder challenge.",
+      "tags": [
+        "elite",
+        "pressure"
+      ]
+    },
+    {
+      "id": "elite-254",
+      "category": "elite",
+      "intensity": "high",
+      "alcohol_optional": true,
+      "prompt": "High stakes: {player} will confess the most random thing in their notes app, unless they choose an optional sip and a backup challenge.",
+      "tags": [
+        "elite",
+        "choice"
+      ]
+    },
+    {
+      "id": "elite-255",
+      "category": "elite",
+      "intensity": "high",
+      "alcohol_optional": true,
+      "prompt": "Spotlight card: {player} can confess the most random thing in their notes app for bragging rights, or refuse and face chaos.",
+      "tags": [
+        "elite",
+        "spotlight"
+      ]
+    },
+    {
+      "id": "elite-256",
+      "category": "elite",
+      "intensity": "high",
+      "alcohol_optional": true,
+      "prompt": "Pressure play: {player} has to confess the most random thing in their notes app or let the group choose a challenge.",
+      "tags": [
+        "elite",
+        "group"
+      ]
+    },
+    {
+      "id": "elite-257",
+      "category": "elite",
+      "intensity": "high",
+      "alcohol_optional": true,
+      "prompt": "Elite card: {player} must recreate their last selfie pose, or pick a harder challenge.",
+      "tags": [
+        "elite",
+        "pressure"
+      ]
+    },
+    {
+      "id": "elite-258",
+      "category": "elite",
+      "intensity": "high",
+      "alcohol_optional": true,
+      "prompt": "High stakes: {player} will recreate their last selfie pose, unless they choose an optional sip and a backup challenge.",
+      "tags": [
+        "elite",
+        "choice"
+      ]
+    },
+    {
+      "id": "elite-259",
+      "category": "elite",
+      "intensity": "high",
+      "alcohol_optional": true,
+      "prompt": "Spotlight card: {player} can recreate their last selfie pose for bragging rights, or refuse and face chaos.",
+      "tags": [
+        "elite",
+        "spotlight"
+      ]
+    },
+    {
+      "id": "elite-260",
+      "category": "elite",
+      "intensity": "high",
+      "alcohol_optional": true,
+      "prompt": "Pressure play: {player} has to recreate their last selfie pose or let the group choose a challenge.",
+      "tags": [
+        "elite",
+        "group"
+      ]
+    },
+    {
+      "id": "elite-261",
+      "category": "elite",
+      "intensity": "high",
+      "alcohol_optional": true,
+      "prompt": "Elite card: {player} must read out their most-used emoji combo, or pick a harder challenge.",
+      "tags": [
+        "elite",
+        "pressure"
+      ]
+    },
+    {
+      "id": "elite-262",
+      "category": "elite",
+      "intensity": "high",
+      "alcohol_optional": true,
+      "prompt": "High stakes: {player} will read out their most-used emoji combo, unless they choose an optional sip and a backup challenge.",
+      "tags": [
+        "elite",
+        "choice"
+      ]
+    },
+    {
+      "id": "elite-263",
+      "category": "elite",
+      "intensity": "high",
+      "alcohol_optional": true,
+      "prompt": "Spotlight card: {player} can read out their most-used emoji combo for bragging rights, or refuse and face chaos.",
+      "tags": [
+        "elite",
+        "spotlight"
+      ]
+    },
+    {
+      "id": "elite-264",
+      "category": "elite",
+      "intensity": "high",
+      "alcohol_optional": true,
+      "prompt": "Pressure play: {player} has to read out their most-used emoji combo or let the group choose a challenge.",
+      "tags": [
+        "elite",
+        "group"
+      ]
+    },
+    {
+      "id": "elite-265",
+      "category": "elite",
+      "intensity": "high",
+      "alcohol_optional": true,
+      "prompt": "Elite card: {player} must admit the most embarrassing song they know by heart, or pick a harder challenge.",
+      "tags": [
+        "elite",
+        "pressure"
+      ]
+    },
+    {
+      "id": "elite-266",
+      "category": "elite",
+      "intensity": "high",
+      "alcohol_optional": true,
+      "prompt": "High stakes: {player} will admit the most embarrassing song they know by heart, unless they choose an optional sip and a backup challenge.",
+      "tags": [
+        "elite",
+        "choice"
+      ]
+    },
+    {
+      "id": "elite-267",
+      "category": "elite",
+      "intensity": "high",
+      "alcohol_optional": true,
+      "prompt": "Spotlight card: {player} can admit the most embarrassing song they know by heart for bragging rights, or refuse and face chaos.",
+      "tags": [
+        "elite",
+        "spotlight"
+      ]
+    },
+    {
+      "id": "elite-268",
+      "category": "elite",
+      "intensity": "high",
+      "alcohol_optional": true,
+      "prompt": "Pressure play: {player} has to admit the most embarrassing song they know by heart or let the group choose a challenge.",
+      "tags": [
+        "elite",
+        "group"
+      ]
+    },
+    {
+      "id": "choice-269",
+      "category": "choice",
+      "intensity": "low",
+      "alcohol_optional": true,
+      "prompt": "{player} can take a mellow challenge, or take an optional sip.",
+      "tags": [
+        "choice",
+        "optional-sip"
+      ]
+    },
+    {
+      "id": "choice-270",
+      "category": "choice",
+      "intensity": "low",
+      "alcohol_optional": true,
+      "prompt": "{player} chooses: take a mellow challenge, or skip with an optional sip.",
+      "tags": [
+        "choice",
+        "optional-sip"
+      ]
+    },
+    {
+      "id": "choice-271",
+      "category": "choice",
+      "intensity": "low",
+      "alcohol_optional": true,
+      "prompt": "Low-pressure card: {player} may take a mellow challenge.",
+      "tags": [
+        "choice",
+        "safe"
+      ]
+    },
+    {
+      "id": "choice-272",
+      "category": "choice",
+      "intensity": "low",
+      "alcohol_optional": true,
+      "prompt": "Choice card for {player}: take a mellow challenge, then pick who goes next.",
+      "tags": [
+        "choice",
+        "safe"
+      ]
+    },
+    {
+      "id": "choice-273",
+      "category": "choice",
+      "intensity": "low",
+      "alcohol_optional": true,
+      "prompt": "{player} can pass the spotlight to someone else, or take an optional sip.",
+      "tags": [
+        "choice",
+        "optional-sip"
+      ]
+    },
+    {
+      "id": "choice-274",
+      "category": "choice",
+      "intensity": "low",
+      "alcohol_optional": true,
+      "prompt": "{player} chooses: pass the spotlight to someone else, or skip with an optional sip.",
+      "tags": [
+        "choice",
+        "optional-sip"
+      ]
+    },
+    {
+      "id": "choice-275",
+      "category": "choice",
+      "intensity": "low",
+      "alcohol_optional": true,
+      "prompt": "Low-pressure card: {player} may pass the spotlight to someone else.",
+      "tags": [
+        "choice",
+        "safe"
+      ]
+    },
+    {
+      "id": "choice-276",
+      "category": "choice",
+      "intensity": "low",
+      "alcohol_optional": true,
+      "prompt": "Choice card for {player}: pass the spotlight to someone else, then pick who goes next.",
+      "tags": [
+        "choice",
+        "safe"
+      ]
+    },
+    {
+      "id": "choice-277",
+      "category": "choice",
+      "intensity": "low",
+      "alcohol_optional": true,
+      "prompt": "{player} can share a safe confession, or take an optional sip.",
+      "tags": [
+        "choice",
+        "optional-sip"
+      ]
+    },
+    {
+      "id": "choice-278",
+      "category": "choice",
+      "intensity": "low",
+      "alcohol_optional": true,
+      "prompt": "{player} chooses: share a safe confession, or skip with an optional sip.",
+      "tags": [
+        "choice",
+        "optional-sip"
+      ]
+    },
+    {
+      "id": "choice-279",
+      "category": "choice",
+      "intensity": "low",
+      "alcohol_optional": true,
+      "prompt": "Low-pressure card: {player} may share a safe confession.",
+      "tags": [
+        "choice",
+        "safe"
+      ]
+    },
+    {
+      "id": "choice-280",
+      "category": "choice",
+      "intensity": "low",
+      "alcohol_optional": true,
+      "prompt": "Choice card for {player}: share a safe confession, then pick who goes next.",
+      "tags": [
+        "choice",
+        "safe"
+      ]
+    },
+    {
+      "id": "choice-281",
+      "category": "choice",
+      "intensity": "low",
+      "alcohol_optional": true,
+      "prompt": "{player} can choose the next category, or take an optional sip.",
+      "tags": [
+        "choice",
+        "optional-sip"
+      ]
+    },
+    {
+      "id": "choice-282",
+      "category": "choice",
+      "intensity": "low",
+      "alcohol_optional": true,
+      "prompt": "{player} chooses: choose the next category, or skip with an optional sip.",
+      "tags": [
+        "choice",
+        "optional-sip"
+      ]
+    },
+    {
+      "id": "choice-283",
+      "category": "choice",
+      "intensity": "low",
+      "alcohol_optional": true,
+      "prompt": "Low-pressure card: {player} may choose the next category.",
+      "tags": [
+        "choice",
+        "safe"
+      ]
+    },
+    {
+      "id": "choice-284",
+      "category": "choice",
+      "intensity": "low",
+      "alcohol_optional": true,
+      "prompt": "Choice card for {player}: choose the next category, then pick who goes next.",
+      "tags": [
+        "choice",
+        "safe"
+      ]
+    },
+    {
+      "id": "choice-285",
+      "category": "choice",
+      "intensity": "low",
+      "alcohol_optional": true,
+      "prompt": "{player} can start a group clap pattern, or take an optional sip.",
+      "tags": [
+        "choice",
+        "optional-sip"
+      ]
+    },
+    {
+      "id": "choice-286",
+      "category": "choice",
+      "intensity": "low",
+      "alcohol_optional": true,
+      "prompt": "{player} chooses: start a group clap pattern, or skip with an optional sip.",
+      "tags": [
+        "choice",
+        "optional-sip"
+      ]
+    },
+    {
+      "id": "choice-287",
+      "category": "choice",
+      "intensity": "low",
+      "alcohol_optional": true,
+      "prompt": "Low-pressure card: {player} may start a group clap pattern.",
+      "tags": [
+        "choice",
+        "safe"
+      ]
+    },
+    {
+      "id": "choice-288",
+      "category": "choice",
+      "intensity": "low",
+      "alcohol_optional": true,
+      "prompt": "Choice card for {player}: start a group clap pattern, then pick who goes next.",
+      "tags": [
+        "choice",
+        "safe"
+      ]
+    },
+    {
+      "id": "choice-289",
+      "category": "choice",
+      "intensity": "low",
+      "alcohol_optional": true,
+      "prompt": "{player} can rename the group for the next round, or take an optional sip.",
+      "tags": [
+        "choice",
+        "optional-sip"
+      ]
+    },
+    {
+      "id": "choice-290",
+      "category": "choice",
+      "intensity": "low",
+      "alcohol_optional": true,
+      "prompt": "{player} chooses: rename the group for the next round, or skip with an optional sip.",
+      "tags": [
+        "choice",
+        "optional-sip"
+      ]
+    },
+    {
+      "id": "choice-291",
+      "category": "choice",
+      "intensity": "low",
+      "alcohol_optional": true,
+      "prompt": "Low-pressure card: {player} may rename the group for the next round.",
+      "tags": [
+        "choice",
+        "safe"
+      ]
+    },
+    {
+      "id": "choice-292",
+      "category": "choice",
+      "intensity": "low",
+      "alcohol_optional": true,
+      "prompt": "Choice card for {player}: rename the group for the next round, then pick who goes next.",
+      "tags": [
+        "choice",
+        "safe"
+      ]
+    }
+  ]
+}

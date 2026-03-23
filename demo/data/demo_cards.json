@@ -1,0 +1,104 @@
+{
+  "fi": [
+    { "id": "fi-001", "category": "warmup", "prompt": "Totuus: {player}, mikä on pahin viesti, jonka olet lähettänyt liian itsevarmana?" },
+    { "id": "fi-002", "category": "warmup", "prompt": "Totuus: {player}, kuka on viimeisin ihminen, jota olet stalkannut aivan liian pitkään?" },
+    { "id": "fi-003", "category": "warmup", "prompt": "Totuus: {player}, mikä on noloin asia, joka löytyy kamerarullastasi juuri nyt?" },
+    { "id": "fi-004", "category": "warmup", "prompt": "Totuus: {player}, mikä on sellainen red flag, jonka olet silti hyväksynyt koska tyyppi oli liian kuuma?" },
+
+    { "id": "fi-005", "category": "spotlight", "prompt": "Haaste: {player} esittää 15 sekunnin ajan itsevarmaa baariflirttiä yhdelle valitsemalleen pelaajalle." },
+    { "id": "fi-006", "category": "spotlight", "prompt": "Haaste: {player} tekee liian intensiivisen catwalkin ja päättää sen täysin kohtuuttomaan poseen." },
+    { "id": "fi-007", "category": "spotlight", "prompt": "Haaste: {player} lukee huoneelle ääneen kolme uskottavaa mutta vähän härskiä pickup linea." },
+    { "id": "fi-008", "category": "spotlight", "prompt": "Haaste: {player} pitää 12 sekunnin viettelevän mutta tahallisen överin mainospuheen itsestään." },
+
+    { "id": "fi-009", "category": "chaos", "prompt": "Never Have I Ever: olen tekstannut exälle tai situationshipille vain koska olin liian humalassa tekemään hyvää päätöstä." },
+    { "id": "fi-010", "category": "chaos", "prompt": "Never Have I Ever: olen pannut vanhan säädön uudelleen vaikka tiesin täydellisesti ettei siitä seuraa mitään hyvää." },
+    { "id": "fi-011", "category": "chaos", "prompt": "Never Have I Ever: olen flirttaillut varatun tai täysin väärän ihmisen kanssa koska se tuntui liian hauskalta." },
+    { "id": "fi-012", "category": "chaos", "prompt": "Never Have I Ever: olen valehdellut kavereille siitä, mitä yön aikana oikeasti tapahtui." },
+
+    { "id": "fi-013", "category": "vote", "prompt": "Kuka todennäköisimmin päätyisi panemaan exäänsä uudelleen ja katuisi sitä vasta aamulla?" },
+    { "id": "fi-014", "category": "vote", "prompt": "Kuka todennäköisimmin jäisi kiinni siitä, että on säätänyt kahta ihmistä samaan aikaan?" },
+    { "id": "fi-015", "category": "vote", "prompt": "Kuka todennäköisimmin olisi porukasta kaikkein villimpi sängyssä vaikka väittäisi muuta?" },
+    { "id": "fi-016", "category": "vote", "prompt": "Kuka todennäköisimmin katoaisi yöksi eikä selittäisi seuraavana päivänä mitään?" },
+
+    { "id": "fi-017", "category": "group", "prompt": "This or That: mieluummin että kaikki näkevät viimeisimmän flirttichatin vai että kaikki kuulevat viimeisimmän humalapuhelun?" },
+    { "id": "fi-018", "category": "group", "prompt": "This or That: pahempi moka, sanoa väärä nimi suudellessa vai lähettää spicy viesti väärälle ihmiselle?" },
+    { "id": "fi-019", "category": "group", "prompt": "This or That: mieluummin yksi täydellinen mutta vaarallinen yö vai kuukauden mittainen sekava situationship?" },
+    { "id": "fi-020", "category": "group", "prompt": "This or That: mieluummin paljastuva one-night stand -tarina vai että porukka näkee pahimman thirst trap -kuvasi?" },
+
+    { "id": "fi-021", "category": "choice", "prompt": "{player} valitsee: paljasta kenet tästä porukasta veisit mieluiten sänkyyn, tee 10 sekunnin likaisen itsevarma flirttinäytelmä tai vapaaehtoinen huikka." },
+    { "id": "fi-022", "category": "choice", "prompt": "{player} valitsee: kerro härskein viesti jonka voisit oikeasti lähettää tänään, lue ääneen yksi tuhman huono pickup line tai vapaaehtoinen huikka." },
+    { "id": "fi-023", "category": "choice", "prompt": "{player} valitsee: kerro kenen kanssa tästä porukasta olisi kaikkein vaarallisin yö, tee 8 sekunnin hidas katsekontakti yhdelle pelaajalle tai vapaaehtoinen huikka." },
+    { "id": "fi-024", "category": "choice", "prompt": "{player} valitsee: vastaa kuka olisi porukan pahin salainen fantasiasi, esitä mustasukkainen kohtaus kuin jäit kiinni tai vapaaehtoinen huikka." },
+
+    { "id": "fi-025", "category": "speed", "prompt": "{player} nimeää viidessä sekunnissa kolme syytä, joiden takia joku olisi liian vaarallinen deitattava." },
+    { "id": "fi-026", "category": "speed", "prompt": "{player} nimeää viidessä sekunnissa kolme asiaa, jotka paljastavat heti että joku on toxic mutta silti kiinnostava." },
+    { "id": "fi-027", "category": "speed", "prompt": "{player} sanoo kolmessa sekunnissa kolme tilannetta, joissa ei pitäisi koskaan lähettää viestiä exälle." },
+    { "id": "fi-028", "category": "speed", "prompt": "{player} luettelee viidessä sekunnissa kolme asiaa, joita ei pitäisi sanoa heti suudelman jälkeen." },
+
+    { "id": "fi-029", "category": "duo", "prompt": "{player} valitsee parin. Keksikää 20 sekunnissa täysin kaoottinen mutta uskottava tarina siitä, miten tapasitte ensimmäisen kerran." },
+    { "id": "fi-030", "category": "duo", "prompt": "{player} valitsee parin. Esittäkää 12 sekuntia, että jäitte kiinni flirttailemasta aivan liian ilmiselvästi." },
+    { "id": "fi-031", "category": "duo", "prompt": "{player} valitsee parin. Antakaa toisillenne uudet nimet, jotka kuulostavat joko exältä tai yökerhon legendalta." },
+    { "id": "fi-032", "category": "duo", "prompt": "{player} valitsee parin. Näyttäkää kolmen sekunnin ajan siltä kuin olisitte juuri tehneet todella huonon mutta hauskan päätöksen." },
+
+    { "id": "fi-033", "category": "elite", "prompt": "Spicy totuus: {player}, kenen kanssa tästä porukasta haluaisit jäädä kahdestaan suljettuun huoneeseen tunniksi?" },
+    { "id": "fi-034", "category": "elite", "prompt": "Spicy totuus: {player}, mikä on härskein asia, jonka haluaisit jonkun tekevän sinulle mutta et yleensä myönnä?" },
+    { "id": "fi-035", "category": "elite", "prompt": "Spicy totuus: {player}, mikä on likaisin ajatus, joka sinulla on ollut jostakusta tässä huoneessa?" },
+    { "id": "fi-036", "category": "elite", "prompt": "Spicy totuus: {player}, kuka tässä porukassa olisi kaikkein huonoin päätös mutta silti täysin mahdoton vastustaa?" },
+
+    { "id": "fi-037", "category": "story", "prompt": "{player} kertoo tarinan illasta, joka alkoi viattomasti ja muuttui nopeasti liian sotkuiseksi." },
+    { "id": "fi-038", "category": "story", "prompt": "{player} kertoo pahimman tilanteen, jossa luuli toisen flirttaavan ja meni täysin all in." },
+    { "id": "fi-039", "category": "story", "prompt": "{player} kertoo juoruisimman tarinan, jonka voi kertoa ilman että nimet on pakko sensuroida." },
+    { "id": "fi-040", "category": "story", "prompt": "{player} kertoo hetken, jolloin tiesi tekevänsä huonon päätöksen mutta jatkoi silti täysillä." }
+  ],
+  "en": [
+    { "id": "en-001", "category": "warmup", "prompt": "Truth: {player}, what is the worst text you have ever sent while feeling way too confident?" },
+    { "id": "en-002", "category": "warmup", "prompt": "Truth: {player}, who is the last person you stalked for way too long?" },
+    { "id": "en-003", "category": "warmup", "prompt": "Truth: {player}, what is the most embarrassing thing sitting in your camera roll right now?" },
+    { "id": "en-004", "category": "warmup", "prompt": "Truth: {player}, what red flag have you ignored just because someone was too hot?" },
+
+    { "id": "en-005", "category": "spotlight", "prompt": "Dare: {player} does 15 seconds of confident bar flirting aimed at one chosen player." },
+    { "id": "en-006", "category": "spotlight", "prompt": "Dare: {player} does an overly intense catwalk and ends it with an absurdly dramatic pose." },
+    { "id": "en-007", "category": "spotlight", "prompt": "Dare: {player} performs three believable but slightly filthy pickup lines for the room." },
+    { "id": "en-008", "category": "spotlight", "prompt": "Dare: {player} gives a 12-second seductive but intentionally over-the-top sales pitch for themselves." },
+
+    { "id": "en-009", "category": "chaos", "prompt": "Never Have I Ever: texted an ex or situationship because I was too drunk to make a good decision." },
+    { "id": "en-010", "category": "chaos", "prompt": "Never Have I Ever: hooked up with an old fling again even though I knew it was a terrible idea." },
+    { "id": "en-011", "category": "chaos", "prompt": "Never Have I Ever: flirted with someone taken or completely wrong just because it was fun." },
+    { "id": "en-012", "category": "chaos", "prompt": "Never Have I Ever: lied to my friends about what really happened during a night out." },
+
+    { "id": "en-013", "category": "vote", "prompt": "Who is most likely to hook up with their ex again and only regret it in the morning?" },
+    { "id": "en-014", "category": "vote", "prompt": "Who is most likely to get caught juggling two people at once?" },
+    { "id": "en-015", "category": "vote", "prompt": "Who is most likely to be the wildest in bed while pretending otherwise?" },
+    { "id": "en-016", "category": "vote", "prompt": "Who is most likely to disappear for the night and explain absolutely nothing the next day?" },
+
+    { "id": "en-017", "category": "group", "prompt": "This or That: would you rather let everyone read your latest flirty chat or hear your latest drunk call?" },
+    { "id": "en-018", "category": "group", "prompt": "This or That: which is worse, saying the wrong name during a kiss or sending a spicy text to the wrong person?" },
+    { "id": "en-019", "category": "group", "prompt": "This or That: one perfect but dangerous night or a month-long chaotic situationship?" },
+    { "id": "en-020", "category": "group", "prompt": "This or That: would you rather have a one-night stand story exposed or let the group see your thirstiest photo?" },
+
+    { "id": "en-021", "category": "choice", "prompt": "{player} chooses: admit who in this group you would most want in your bed, do a 10-second dirty-confident flirting scene, or take an optional sip." },
+    { "id": "en-022", "category": "choice", "prompt": "{player} chooses: tell the filthiest text you could realistically send tonight, read one shamelessly dirty pickup line out loud, or take an optional sip." },
+    { "id": "en-023", "category": "choice", "prompt": "{player} chooses: reveal who in this group would be the most dangerous one-night decision, do an 8-second slow eye-contact challenge with one player, or take an optional sip." },
+    { "id": "en-024", "category": "choice", "prompt": "{player} chooses: answer who here is your worst secret fantasy, perform a jealous scene like you just got caught, or take an optional sip." },
+
+    { "id": "en-025", "category": "speed", "prompt": "{player} names three reasons someone would be too dangerous to date in five seconds." },
+    { "id": "en-026", "category": "speed", "prompt": "{player} names three signs someone is toxic but still weirdly attractive in five seconds." },
+    { "id": "en-027", "category": "speed", "prompt": "{player} says three situations when you should never text your ex in three seconds." },
+    { "id": "en-028", "category": "speed", "prompt": "{player} lists three things you should never say right after a kiss in five seconds." },
+
+    { "id": "en-029", "category": "duo", "prompt": "{player} picks a partner. Invent a chaotic but believable story about how you first met in 20 seconds." },
+    { "id": "en-030", "category": "duo", "prompt": "{player} picks a partner. Act out 12 seconds of getting caught flirting way too obviously." },
+    { "id": "en-031", "category": "duo", "prompt": "{player} picks a partner. Give each other new names that sound either like an ex or a nightclub legend." },
+    { "id": "en-032", "category": "duo", "prompt": "{player} picks a partner. Freeze for three seconds like you both just made a terrible but hilarious decision." },
+
+    { "id": "en-033", "category": "elite", "prompt": "Spicy truth: {player}, who in this group would you most want locked in a room with for an hour?" },
+    { "id": "en-034", "category": "elite", "prompt": "Spicy truth: {player}, what is the dirtiest thing you would want someone to do to you that you do not usually admit?" },
+    { "id": "en-035", "category": "elite", "prompt": "Spicy truth: {player}, what is the filthiest thought you have had about someone in this room?" },
+    { "id": "en-036", "category": "elite", "prompt": "Spicy truth: {player}, who here would be the worst decision and still completely impossible to resist?" },
+
+    { "id": "en-037", "category": "story", "prompt": "{player} tells a story about a night that started innocent and turned messy fast." },
+    { "id": "en-038", "category": "story", "prompt": "{player} tells their worst story about thinking someone was flirting and going all in." },
+    { "id": "en-039", "category": "story", "prompt": "{player} tells the juiciest story they can tell without needing to censor every name." },
+    { "id": "en-040", "category": "story", "prompt": "{player} tells about a moment when they knew they were making a bad decision and still committed anyway." }
+  ]
+}

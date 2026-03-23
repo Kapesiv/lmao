@@ -1,0 +1,268 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		A00000000000000000000001 /* PartyDeckApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = A00000000000000000000011 /* PartyDeckApp.swift */; };
+		A00000000000000000000002 /* RootView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A00000000000000000000012 /* RootView.swift */; };
+		A00000000000000000000003 /* PartyDeckContentStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = A00000000000000000000013 /* PartyDeckContentStore.swift */; };
+		A00000000000000000000004 /* PartyDeckURLSchemeHandler.swift in Sources */ = {isa = PBXBuildFile; fileRef = A00000000000000000000014 /* PartyDeckURLSchemeHandler.swift */; };
+		A00000000000000000000005 /* static in Resources */ = {isa = PBXBuildFile; fileRef = A00000000000000000000015 /* static */; };
+		A00000000000000000000006 /* data in Resources */ = {isa = PBXBuildFile; fileRef = A00000000000000000000016 /* data */; };
+		A00000000000000000000007 /* partydeck_app_icon.png in Resources */ = {isa = PBXBuildFile; fileRef = A00000000000000000000017 /* partydeck_app_icon.png */; };
+		A00000000000000000000008 /* bootstrap-fi.json in Resources */ = {isa = PBXBuildFile; fileRef = A00000000000000000000018 /* bootstrap-fi.json */; };
+		A00000000000000000000009 /* bootstrap-en.json in Resources */ = {isa = PBXBuildFile; fileRef = A00000000000000000000019 /* bootstrap-en.json */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		A00000000000000000000010 /* PartyDeckNative.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = PartyDeckNative.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		A00000000000000000000011 /* PartyDeckApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PartyDeckApp.swift; sourceTree = "<group>"; };
+		A00000000000000000000012 /* RootView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RootView.swift; sourceTree = "<group>"; };
+		A00000000000000000000013 /* PartyDeckContentStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PartyDeckContentStore.swift; sourceTree = "<group>"; };
+		A00000000000000000000014 /* PartyDeckURLSchemeHandler.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PartyDeckURLSchemeHandler.swift; sourceTree = "<group>"; };
+		A00000000000000000000015 /* static */ = {isa = PBXFileReference; lastKnownFileType = folder; name = static; path = ../demo/static; sourceTree = SOURCE_ROOT; };
+		A00000000000000000000016 /* data */ = {isa = PBXFileReference; lastKnownFileType = folder; name = data; path = ../demo/data; sourceTree = SOURCE_ROOT; };
+		A00000000000000000000017 /* partydeck_app_icon.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; name = partydeck_app_icon.png; path = ../assets/icon/partydeck_app_icon.png; sourceTree = SOURCE_ROOT; };
+		A00000000000000000000018 /* bootstrap-fi.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = "bootstrap-fi.json"; sourceTree = "<group>"; };
+		A00000000000000000000019 /* bootstrap-en.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = "bootstrap-en.json"; sourceTree = "<group>"; };
+		A0000000000000000000001A /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		A0000000000000000000001B /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		A0000000000000000000001C = {
+			isa = PBXGroup;
+			children = (
+				A0000000000000000000001D /* PartyDeckNative */,
+				A0000000000000000000001E /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		A0000000000000000000001D /* PartyDeckNative */ = {
+			isa = PBXGroup;
+			children = (
+				A00000000000000000000011 /* PartyDeckApp.swift */,
+				A00000000000000000000012 /* RootView.swift */,
+				A00000000000000000000013 /* PartyDeckContentStore.swift */,
+				A00000000000000000000014 /* PartyDeckURLSchemeHandler.swift */,
+				A00000000000000000000018 /* bootstrap-fi.json */,
+				A00000000000000000000019 /* bootstrap-en.json */,
+				A0000000000000000000001A /* Info.plist */,
+				A00000000000000000000015 /* static */,
+				A00000000000000000000016 /* data */,
+				A00000000000000000000017 /* partydeck_app_icon.png */,
+			);
+			path = PartyDeckNative;
+			sourceTree = "<group>";
+		};
+		A0000000000000000000001E /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				A00000000000000000000010 /* PartyDeckNative.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		A0000000000000000000001F /* PartyDeckNative */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = A00000000000000000000020 /* Build configuration list for PBXNativeTarget "PartyDeckNative" */;
+			buildPhases = (
+				A00000000000000000000021 /* Sources */,
+				A0000000000000000000001B /* Frameworks */,
+				A00000000000000000000022 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = PartyDeckNative;
+			productName = PartyDeckNative;
+			productReference = A00000000000000000000010 /* PartyDeckNative.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		A00000000000000000000023 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 2630;
+				LastUpgradeCheck = 2630;
+				TargetAttributes = {
+					A0000000000000000000001F = {
+						CreatedOnToolsVersion = 26.3;
+					};
+				};
+			};
+			buildConfigurationList = A00000000000000000000024 /* Build configuration list for PBXProject "PartyDeckNative" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = A0000000000000000000001C;
+			productRefGroup = A0000000000000000000001E /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				A0000000000000000000001F /* PartyDeckNative */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		A00000000000000000000022 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A00000000000000000000005 /* static in Resources */,
+				A00000000000000000000006 /* data in Resources */,
+				A00000000000000000000007 /* partydeck_app_icon.png in Resources */,
+				A00000000000000000000008 /* bootstrap-fi.json in Resources */,
+				A00000000000000000000009 /* bootstrap-en.json in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		A00000000000000000000021 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A00000000000000000000001 /* PartyDeckApp.swift in Sources */,
+				A00000000000000000000002 /* RootView.swift in Sources */,
+				A00000000000000000000003 /* PartyDeckContentStore.swift in Sources */,
+				A00000000000000000000004 /* PartyDeckURLSchemeHandler.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		A00000000000000000000025 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		A00000000000000000000026 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+		A00000000000000000000027 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGNING_ALLOWED = NO;
+				CODE_SIGNING_REQUIRED = NO;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = PartyDeckNative/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.kasperi.partydecknative;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = NO;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		A00000000000000000000028 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGNING_ALLOWED = NO;
+				CODE_SIGNING_REQUIRED = NO;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = PartyDeckNative/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.kasperi.partydecknative;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = NO;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		A00000000000000000000024 /* Build configuration list for PBXProject "PartyDeckNative" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A00000000000000000000025 /* Debug */,
+				A00000000000000000000026 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		A00000000000000000000020 /* Build configuration list for PBXNativeTarget "PartyDeckNative" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A00000000000000000000027 /* Debug */,
+				A00000000000000000000028 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = A00000000000000000000023 /* Project object */;
+}

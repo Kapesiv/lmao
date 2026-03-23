@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1290" height="2796" viewBox="0 0 1290 2796" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#181320"/>
+      <stop offset="55%" stop-color="#0F0F0F"/>
+      <stop offset="100%" stop-color="#070707"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="50%" cy="30%" r="60%">
+      <stop offset="0%" stop-color="#A970FF" stop-opacity="0.65"/>
+      <stop offset="60%" stop-color="#7C3AED" stop-opacity="0.20"/>
+      <stop offset="100%" stop-color="#7C3AED" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="cardStroke" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#E6D5FF" stop-opacity="0.70"/>
+      <stop offset="100%" stop-color="#8B5CF6" stop-opacity="0.30"/>
+    </linearGradient>
+    <linearGradient id="cardFill" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.17"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.05"/>
+    </linearGradient>
+    <filter id="softGlow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="36" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+  
+  <rect width="1290" height="2796" fill="url(#bg)"/>
+  <circle cx="645" cy="520" r="540" fill="url(#glow)"/>
+  <circle cx="1040" cy="2240" r="300" fill="url(#glow)" opacity="0.50"/>
+  <text x="120" y="120" fill="#CFAEFF" font-family="Avenir Next, SF Pro Text, Helvetica, Arial, sans-serif" font-size="36" font-weight="700" letter-spacing="6">PARTYDECK</text>
+  <text x="120" y="286" fill="#F8F3FF" font-family="Avenir Next, SF Pro Display, Helvetica, Arial, sans-serif" font-size="104" font-weight="700">One price.</text><text x="120" y="414" fill="#F8F3FF" font-family="Avenir Next, SF Pro Display, Helvetica, Arial, sans-serif" font-size="104" font-weight="700"> Full experience.</text>
+  <text x="120" y="570" fill="#C7BEDD" font-family="Avenir Next, SF Pro Text, Helvetica, Arial, sans-serif" font-size="44" font-weight="500">Pay once. Play without limits.</text>
+  
+  <g filter="url(#softGlow)">
+    <rect x="300" y="960" width="690" height="1080" rx="72" fill="url(#cardFill)" stroke="url(#cardStroke)" stroke-width="7"/>
+    <rect x="350" y="1010" width="590" height="980" rx="58" fill="#120D1E" fill-opacity="0.40" stroke="#E8D8FF" stroke-opacity="0.24"/>
+  </g>
+  <text x="420" y="1180" fill="#D9BFFF" font-family="Avenir Next, SF Pro Text, Helvetica, Arial, sans-serif" font-size="34" font-weight="700" letter-spacing="4">CARD</text>
+  <text x="420" y="1320" fill="#F8F3FF" font-family="Avenir Next, SF Pro Display, Helvetica, Arial, sans-serif" font-size="72" font-weight="700">No ads. No subscriptions. No paywall in the middle of the night.</text>
+  
+  
+  <rect x="120" y="2080" width="430" height="112" rx="56" fill="#8B5CF6" fill-opacity="0.22" stroke="#E9D9FF" stroke-opacity="0.32"/>
+  <text x="170" y="2153" fill="#F8F3FF" font-family="Avenir Next, SF Pro Display, Helvetica, Arial, sans-serif" font-size="54" font-weight="700">EUR 4.99 one-time</text>
+
+  <text x="120" y="2540" fill="#C7BEDD" font-family="Avenir Next, SF Pro Text, Helvetica, Arial, sans-serif" font-size="30" font-weight="500">File: screenshot_06_premium_en.svg</text>
+
+</svg>

@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="fi">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="theme-color" content="#0b1620" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <link rel="manifest" href="/manifest.webmanifest" />
+    <link rel="apple-touch-icon" href="/app-icon.png" />
+    <title>PartyDeck Demo</title>
+    <link rel="stylesheet" href="/styles.css?v=20260323d" />
+  </head>
+  <body>
+    <main class="app-shell">
+      <section class="phone-frame">
+        <header class="topbar">
+          <div class="topbar-copy">
+            <p class="eyebrow">PARTYDECK</p>
+            <h1 id="title">PartyDeck</h1>
+          </div>
+          <div class="topbar-actions">
+            <span id="sessionPill" class="ghost-chip ghost-chip-hidden"></span>
+            <button id="langToggle" class="ghost-chip" type="button">EN</button>
+          </div>
+        </header>
+
+        <section id="homeScreen" class="screen screen-active screen-home">
+          <div class="screen-home-main">
+            <section class="hero-panel hero-panel-large hero-panel-home">
+              <div class="hero-copy">
+                <p id="subtitle" class="subtitle"></p>
+                <h2 id="heroTitle" class="hero-title"></h2>
+                <p id="heroBody" class="tagline"></p>
+                <p id="tagline" class="hero-footnote"></p>
+              </div>
+            </section>
+            <div class="action-column home-actions">
+              <button id="startButton" class="action-button action-button-large" type="button"></button>
+              <button id="resumeButton" class="action-button action-button-muted action-button-large hidden" type="button"></button>
+            </div>
+          </div>
+        </section>
+
+        <section id="setupScreen" class="screen hidden screen-setup">
+          <section class="setup-intro">
+            <div class="setup-intro-copy">
+              <p class="eyebrow">SETUP</p>
+              <h2 id="setupTitle" class="section-title"></h2>
+              <p id="setupBody" class="section-copy"></p>
+            </div>
+            <button id="backToHomeButton" class="ghost-chip ghost-chip-strong" type="button"></button>
+          </section>
+
+          <section class="section-panel setup-lobby-panel">
+            <section class="setup-row setup-row-players">
+              <div class="setup-row-head">
+                <div>
+                  <p class="eyebrow">ROSTER</p>
+                  <h3 id="playersTitle" class="section-subtitle"></h3>
+                  <p id="playersHint" class="section-copy"></p>
+                </div>
+                <div class="setup-row-actions">
+                  <span id="playersCount" class="setup-count"></span>
+                  <button id="addPlayerButton" class="ghost-chip setup-inline-action" type="button"></button>
+                </div>
+              </div>
+              <div id="playersList" class="players-list"></div>
+            </section>
+
+            <section class="setup-row setup-row-toggle">
+              <div class="setup-row-head">
+                <div>
+                  <p class="eyebrow">MODE</p>
+                  <p id="optionalSipHint" class="section-copy"></p>
+                </div>
+              </div>
+              <label class="toggle-row" for="optionalSipToggle">
+                <span id="optionalSipLabel"></span>
+                <span class="toggle-shell">
+                  <input id="optionalSipToggle" type="checkbox" checked />
+                  <span class="toggle-knob"></span>
+                </span>
+              </label>
+            </section>
+
+          </section>
+
+          <button id="createSessionButton" class="action-button action-button-large setup-submit" type="button"></button>
+        </section>
+
+        <section id="categoryScreen" class="screen hidden screen-categories">
+          <section class="setup-lobby-panel">
+            <section class="setup-row-categories">
+              <div class="setup-row-head">
+                <div>
+                  <h3 id="categoriesTitle" class="section-subtitle"></h3>
+                </div>
+                <div class="setup-row-actions">
+                  <span id="categoriesCount" class="categories-meta-count"></span>
+                  <button id="backToSetupButton" class="setup-inline-action" type="button"></button>
+                </div>
+              </div>
+              <div id="categoriesGrid" class="categories-grid"></div>
+            </section>
+          </section>
+        </section>
+
+        <section id="playScreen" class="screen hidden screen-play">
+          <section class="deck-panel play-deck-panel">
+            <div class="deck-head play-deck-head">
+              <span id="cardBadge" class="card-badge"></span>
+              <span id="cardCategory" class="card-category"></span>
+            </div>
+
+            <div class="deck-stage">
+              <article id="card" class="main-card" aria-live="polite">
+                <p id="cardPrompt" class="card-prompt"></p>
+                <div class="swipe-hint">
+                  <span class="swipe-arrow">←</span>
+                  <span id="swipeHint" class="swipe-caption"></span>
+                  <span class="swipe-arrow">→</span>
+                </div>
+              </article>
+            </div>
+          </section>
+
+          <div class="action-row play-actions">
+              <button id="skipButton" class="action-button action-button-muted play-action-secondary" type="button"></button>
+              <button id="undoButton" class="action-button action-button-mid play-action-secondary" type="button"></button>
+              <button id="playButton" class="action-button" type="button"></button>
+            </div>
+        </section>
+
+        <section id="cardFocusModal" class="card-focus-modal hidden" aria-hidden="true">
+          <div class="card-focus-sheet">
+            <div class="card-focus-body">
+              <p id="cardFocusPrompt" class="card-focus-prompt"></p>
+            </div>
+          </div>
+        </section>
+
+        <section id="summaryScreen" class="screen hidden">
+          <section class="hero-panel">
+            <div class="hero-copy">
+              <p class="eyebrow">WRAP</p>
+              <h2 id="summaryTitle" class="hero-title"></h2>
+              <p id="summaryBody" class="tagline"></p>
+            </div>
+          </section>
+
+          <section class="summary-grid">
+            <article class="summary-card">
+              <p id="summaryCardsLabel" class="eyebrow"></p>
+              <p id="summaryCardsValue" class="summary-value"></p>
+            </article>
+            <article class="summary-card">
+              <p id="summaryPlayersLabel" class="eyebrow"></p>
+              <p id="summaryPlayersValue" class="summary-value summary-value-small"></p>
+            </article>
+            <article class="summary-card">
+              <p id="summaryCategoriesLabel" class="eyebrow"></p>
+              <p id="summaryCategoriesValue" class="summary-value summary-value-small"></p>
+            </article>
+          </section>
+
+          <div class="action-column">
+            <button id="playAgainButton" class="action-button action-button-large" type="button"></button>
+            <button id="editSetupButton" class="action-button action-button-muted action-button-large" type="button"></button>
+          </div>
+        </section>
+      </section>
+    </main>
+
+    <section id="disclaimerModal" class="modal visible">
+      <div class="modal-card">
+        <p class="eyebrow">SAFE PLAY</p>
+        <h2 id="disclaimerTitle"></h2>
+        <p id="disclaimerBody" class="modal-copy"></p>
+        <button id="dismissDisclaimer" class="action-button modal-button" type="button"></button>
+      </div>
+    </section>
+
+    <script src="/app.js?v=20260323d" defer></script>
+  </body>
+</html>
